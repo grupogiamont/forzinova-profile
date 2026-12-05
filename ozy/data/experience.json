@@ -1,0 +1,416 @@
+[
+  {
+    "id": "exp-1",
+    "year": "2026 - Presente",
+    "year_en": "2026 - Present",
+    "title": "IT Support Specialist",
+    "company": "SOC1 — Betel Servicios Quality SL",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Soporte técnico y resolución de incidencias multiarea.",
+    "description_en": "Multi-area technical support and incident resolution.",
+    "responsibilities": [],
+    "technologies": [
+      "Soporte Técnico",
+      "Resolución de Incidencias"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-2",
+    "year": "2026 - Presente",
+    "year_en": "2026 - Present",
+    "title": "Senior Creative Developer",
+    "company": "Startup Scan2Tips",
+    "location": "Remoto",
+    "location_en": "Remote",
+    "description": "Fintech / Payment Processing. Desarrollo de aplicaciones de pagos digitales y construcción end-to-end de infraestructura cloud, seguridad y prácticas DevSecOps desde cero.",
+    "description_en": "Fintech / Payment Processing. Development of digital payment applications and end-to-end build-out of cloud infrastructure, security, and DevSecOps practices from the ground up.",
+    "responsibilities": [],
+    "technologies": [
+      "Fintech",
+      "Payment Processing",
+      "Cloud Infrastructure",
+      "DevSecOps"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-3",
+    "year": "2026 - Presente",
+    "year_en": "2026 - Present",
+    "title": "Developer",
+    "company": "Print3D Startup",
+    "location": "Remoto",
+    "location_en": "Remote",
+    "description": "Digital Commerce Platform. Desarrollo de plataforma para comercialización de productos digitales.",
+    "description_en": "Digital Commerce Platform. Development of a platform for marketing digital products.",
+    "responsibilities": [],
+    "technologies": [
+      "E-commerce",
+      "Desarrollo Web"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-4",
+    "year": "Jul 2025 – Nov 2025",
+    "title": "Docente voluntario de cursos de Ciberseguridad",
+    "title_en": "Volunteer Cybersecurity Course Instructor",
+    "company": "CEPI Alcobendas San Sebastián de los Reyes",
+    "location": "Madrid, España",
+    "location_en": "Madrid, Spain",
+    "description": "Docente voluntario impartiendo conocimientos sobre ciberseguridad a diferentes grupos.",
+    "description_en": "Volunteer instructor teaching cybersecurity knowledge to different groups.",
+    "responsibilities": [],
+    "technologies": [
+      "Ciberseguridad",
+      "Docencia"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-5",
+    "year": "Ene 2023 – Dic 2024",
+    "year_en": "Jan 2023 – Dec 2024",
+    "title": "Consultoría tecnológica Adhoc",
+    "title_en": "Ad-hoc Technology Consulting",
+    "company": "Centro de Formación de Fuerzas Especiales Policiales el Junquito",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Generación del sistema informático de monitoreo masivo en sistemas de CCTV mediante el cruce de bases de datos gubernamentales.",
+    "description_en": "Development of a mass CCTV monitoring information system through the cross-referencing of government databases.",
+    "responsibilities": [],
+    "technologies": [
+      "CCTV",
+      "Sistemas Informáticos",
+      "Bases de Datos"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-6",
+    "year": "Ene 2022 – Dic 2024",
+    "year_en": "Jan 2022 – Dec 2024",
+    "title": "Consultor y soporte técnico",
+    "title_en": "Consultant and Technical Support",
+    "company": "División de Inteligencia Estratégica (DIE) de la CPNB",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Analista en Salas de Análisis e Investigaciones internas. Soporte técnico de infraestructura de comunicaciones y vigilancia. Asistente del Jefe de Educación Nacional. Encargado técnico de la base de Central de Inteligencia. Comisión de Servicio en apoyo tecnológico al CEFOES.",
+    "description_en": "Analyst in internal Analysis and Investigation Rooms. Technical support for communications and surveillance infrastructure. Assistant to the Head of National Education. Technical officer for the Central Intelligence base. Service commission providing technology support to CEFOES.",
+    "responsibilities": [],
+    "technologies": [
+      "Análisis",
+      "Soporte Técnico",
+      "Vigilancia",
+      "Comunicaciones"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg",
+    "links": [
+      { "text": "Instagram", "url": "https://www.instagram.com/die_cpnb/" }
+    ]
+  },
+  {
+    "id": "exp-7",
+    "year": "Nov 2022 - Jul 2024",
+    "title": "Instructor de Capacitación en Tecnologías aplicadas a la Seguridad",
+    "title_en": "Training Instructor in Security-Applied Technologies",
+    "company": "Gobierno Central · Funcionario",
+    "location": "Caracas, Distrito Federal, Venezuela",
+    "location_en": "Caracas, Federal District, Venezuela",
+    "description": "Capacitación en áreas tecnológicas, defensa digital y consciencia digital a los Aspirantes para Agentes policiales de la división de Inteligencia Estratégica.",
+    "description_en": "Training in technology, digital defense, and digital awareness for police officer candidates in the Strategic Intelligence division.",
+    "responsibilities": [],
+    "technologies": [
+      "Defensa Digital",
+      "Capacitación",
+      "Tecnología Aplicada"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-8",
+    "year": "Ene 2021 – Jul 2025",
+    "year_en": "Jan 2021 – Jul 2025",
+    "title": "Director de Tecnologías Externo",
+    "title_en": "External Technology Director",
+    "company": "Colchones confort",
+    "location": "Remoto / Híbrido",
+    "location_en": "Remote / Hybrid",
+    "description": "Empresa líder en el sector textil. Liderazgo en el área tecnológica, infraestructura y estrategia IT.",
+    "description_en": "Leading company in the textile sector. Leadership in technology, infrastructure, and IT strategy.",
+    "responsibilities": [],
+    "technologies": [
+      "Dirección IT",
+      "Estrategia Tecnológica",
+      "Retail/Textil"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg",
+    "links": [
+      {
+        "text": "Sitio Web",
+        "text_en": "Website",
+        "url": "https://colchonescomonfort.com"
+      }
+    ]
+  },
+  {
+    "id": "exp-9",
+    "year": "Ene 2018 – Dic 2020",
+    "year_en": "Jan 2018 – Dec 2020",
+    "title": "Consultor Tecnológico",
+    "title_en": "Technology Consultant",
+    "company": "Grupo empresarial WSport Casino",
+    "location": "Presencial / Remoto",
+    "location_en": "On-site / Remote",
+    "description": "Consultor para empresa líder en sur América en el sector de apuestas de azar.",
+    "description_en": "Consultant for a leading company in the South American gambling and betting sector.",
+    "responsibilities": [],
+    "technologies": [
+      "Consultoría",
+      "Tecnología de Apuestas"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-10",
+    "year": "Ene 2018 – Jul 2024",
+    "year_en": "Jan 2018 – Jul 2024",
+    "title": "Asesoría en proyectos de criptomonedas",
+    "title_en": "Cryptocurrency Project Advisory",
+    "company": "Independiente",
+    "location": "Remoto",
+    "location_en": "Remote",
+    "description": "Blockchain y minería digital Bitcoin y Ethereum con ASICS y RIG.",
+    "description_en": "Blockchain and Bitcoin/Ethereum digital mining with ASICs and mining rigs.",
+    "responsibilities": [],
+    "technologies": [
+      "Blockchain",
+      "Bitcoin",
+      "Ethereum",
+      "Minería Digital"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-11",
+    "year": "Ago 2017 – Jul 2025",
+    "year_en": "Aug 2017 – Jul 2025",
+    "title": "Director de tecnología y Mercado corporativo",
+    "title_en": "Director of Technology and Corporate Market",
+    "company": "Consultora FORZINOVA CA",
+    "location": "Presencial / Remoto",
+    "location_en": "On-site / Remote",
+    "description": "Evolución de roles: 2022 Director de tecnología y Mercado corporativo, 2021 Director de Tecnología, 2019 Gerente de tecnología, 2018 Gerente de implementación.",
+    "description_en": "Role progression: 2022 Director of Technology and Corporate Market, 2021 Director of Technology, 2019 Technology Manager, 2018 Implementation Manager.",
+    "responsibilities": [],
+    "technologies": [
+      "Gestión IT",
+      "Mercado Corporativo",
+      "Dirección de Proyectos"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-12",
+    "year": "Ago 2011 – Actualidad",
+    "year_en": "Aug 2011 – Present",
+    "title": "Consultor e implementador tecnológico",
+    "title_en": "Technology Consultant and Implementer",
+    "company": "OSGE COMPUTER CA",
+    "location": "Presencial / Remoto",
+    "location_en": "On-site / Remote",
+    "description": "Instalador de Sistemas de CCTV, Seguridad electrónica, Arreglos de Red, Infraestructura de Servidores, levantamiento de proyectos.",
+    "description_en": "Installer of CCTV systems and electronic security, network fixes, server infrastructure, and project scoping.",
+    "responsibilities": [],
+    "technologies": [
+      "CCTV",
+      "Seguridad Electrónica",
+      "Redes",
+      "Servidores"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-13",
+    "year": "Ago 2011 - Jul 2013",
+    "year_en": "Aug 2011 - Jul 2013",
+    "title": "Especialista en soporte para tecnología",
+    "title_en": "Technology Support Specialist",
+    "company": "NB EXPORT CA",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Especialista en instalación de sistemas CCTV, seguridad electrónica e infraestructura tecnológica (redes, servidores y cableado estructurado). Levantamiento y ejecución de proyectos técnicos adaptados para PYMES, entidades bancarias y organismos gubernamentales.",
+    "description_en": "Specialist in the installation of CCTV systems, electronic security, and technology infrastructure (networks, servers, and structured cabling). Scoping and execution of technical projects tailored for SMEs, banking institutions, and government agencies.",
+    "responsibilities": [],
+    "technologies": [
+      "Soporte Técnico",
+      "Redes",
+      "Cableado Estructurado"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-14",
+    "year": "2010 – 2013",
+    "title": "Distribuidor Independiente",
+    "title_en": "Independent Distributor",
+    "company": "PrintON",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Soluciones de impresión, consumibles, en la línea Tóner, Tintas, cintas y papelería.",
+    "description_en": "Printing solutions and consumables, including toner, ink, ribbons, and stationery.",
+    "responsibilities": [],
+    "technologies": [
+      "Soluciones de Impresión",
+      "Ventas"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-15",
+    "year": "2009 – 2013",
+    "title": "Director de Operaciones",
+    "title_en": "Director of Operations",
+    "company": "SOTEC Global",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Dirección de logística de operaciones en el área Tecnología en una cartera de 92 empresas del sector industrial.",
+    "description_en": "Management of technology operations logistics across a portfolio of 92 companies in the industrial sector.",
+    "responsibilities": [],
+    "technologies": [
+      "Operaciones IT",
+      "Logística",
+      "Gestión Industrial"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-16",
+    "year": "May 2009 - Jul 2011",
+    "title": "Supervisor de Soporte Técnico y Adm. de Bases de Datos",
+    "title_en": "Technical Support Supervisor & Database Administrator",
+    "company": "United Shelter",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Responsable de administración, soporte técnico y actualización de bases de datos de clientes. Supervisión y formación del personal técnico, resolución de incidencias y coordinación operativa diaria.",
+    "description_en": "Responsible for administration, technical support, and updates to client databases. Supervision and training of technical staff, incident resolution, and daily operational coordination.",
+    "responsibilities": [],
+    "technologies": [
+      "Soporte Técnico",
+      "Bases de Datos",
+      "Supervisión"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-17",
+    "year": "2009 – 2011",
+    "title": "Gerencia de Informática",
+    "title_en": "IT Management",
+    "company": "United Global LC, C.A",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Administración, soporte, bases de datos clientes, supervisión, evaluación y apoyo a personal técnico en el área.",
+    "description_en": "Administration, support, client databases, supervision, evaluation, and support for technical staff in the area.",
+    "responsibilities": [],
+    "technologies": [
+      "Gerencia IT",
+      "Administración",
+      "Bases de Datos"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-18",
+    "year": "Ago 2008 – Ago 2010",
+    "year_en": "Aug 2008 – Aug 2010",
+    "title": "Blindador e instalador",
+    "title_en": "Armoring Technician and Installer",
+    "company": "Blindados de Venezuela SA",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Blindador de coches e instalador de sistemas de CCTV analógicos.",
+    "description_en": "Vehicle armoring technician and installer of analog CCTV systems.",
+    "responsibilities": [],
+    "technologies": [
+      "Blindaje",
+      "CCTV Analógico",
+      "Instalación"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-19",
+    "year": "Sep 2006 – Jul 2008",
+    "title": "Diseñador gráfico",
+    "title_en": "Graphic Designer",
+    "company": "TIPOGRAFÍA LITOGRAFÍA CHACAO",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Creación de diseños, diagramación y maquetación gráfica.",
+    "description_en": "Creation of designs, layout, and graphic composition.",
+    "responsibilities": [],
+    "technologies": [
+      "Diseño Gráfico",
+      "Maquetación"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-20",
+    "year": "2006 – 2009",
+    "title": "Trabajador Freelance",
+    "title_en": "Freelance Worker",
+    "company": "Independiente",
+    "location": "Remoto / Presencial",
+    "location_en": "Remote / On-site",
+    "description": "Reparación de Computadores, Notebooks, Impresoras, Programación, diagramación web, diseño gráfico.",
+    "description_en": "Repair of computers, laptops, and printers; programming, web layout, and graphic design.",
+    "responsibilities": [],
+    "technologies": [
+      "Reparación PC",
+      "Programación Web",
+      "Diseño"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-21",
+    "year": "Ene 2004 – Jul 2006",
+    "year_en": "Jan 2004 – Jul 2006",
+    "title": "Técnico de soporte de TI",
+    "title_en": "IT Support Technician",
+    "company": "INFOCENTER CA",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Atención al cliente, comercial de Ventas y soporte técnico. Instalación, configuración y mantenimiento de equipos informáticos.",
+    "description_en": "Customer service, sales, and technical support. Installation, configuration, and maintenance of computer equipment.",
+    "responsibilities": [],
+    "technologies": [
+      "Soporte TI",
+      "Atención al Cliente",
+      "Mantenimiento"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
+    "id": "exp-22",
+    "year": "Ene 1999 – Dic 2003",
+    "year_en": "Jan 1999 – Dec 2003",
+    "title": "Servicio técnico de computadores",
+    "title_en": "Computer Technical Service",
+    "company": "Freelance",
+    "location": "Presencial",
+    "location_en": "On-site",
+    "description": "Mantenimiento y servicio técnico informático general.",
+    "description_en": "General computer maintenance and technical service.",
+    "responsibilities": [],
+    "technologies": [
+      "Soporte Técnico",
+      "Hardware"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  }
+]

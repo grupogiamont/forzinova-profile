@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "cert-r-1",
+    "name": "Certificado HP",
+    "institution": "VARIOS",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_1.pdf"
+  },
+  {
+    "id": "cert-r-2",
+    "name": "Computer Hardware Basics",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_2.pdf"
+  },
+  {
+    "id": "cert-r-3",
+    "name": "Digital Awareness",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_3.pdf"
+  },
+  {
+    "id": "cert-r-4",
+    "name": "Discovering Entrepreneurship",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_4.pdf"
+  },
+  {
+    "id": "cert-r-5",
+    "name": "Ethical Hacker",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_5.pdf"
+  },
+  {
+    "id": "cert-r-6",
+    "name": "Introduction to Cybersecurity",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_6.pdf"
+  },
+  {
+    "id": "cert-r-7",
+    "name": "Introduction to Data Science",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_7.pdf"
+  },
+  {
+    "id": "cert-r-8",
+    "name": "Introduction to IoT",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_8.pdf"
+  },
+  {
+    "id": "cert-r-9",
+    "name": "Junior Cybersecurity Analyst Career Path certifica",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_9.pdf"
+  },
+  {
+    "id": "cert-r-10",
+    "name": "Linux Unhatched",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_10.pdf"
+  },
+  {
+    "id": "cert-r-12",
+    "name": "Networking Basics",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_12.pdf"
+  },
+  {
+    "id": "cert-r-13",
+    "name": "Network Defense",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_13.pdf"
+  },
+  {
+    "id": "cert-r-14",
+    "name": "Operating Systems Basics",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_14.pdf"
+  },
+  {
+    "id": "cert-r-15",
+    "name": "Python Essentials",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_15.pdf"
+  },
+  {
+    "id": "cert-r-16",
+    "name": "Using Computer and Mobile Devices",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_16.pdf"
+  },
+  {
+    "id": "cert-r-17",
+    "name": "English for IT 2",
+    "institution": "IDIOMAS",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_17.pdf"
+  },
+  {
+    "id": "cert-r-18",
+    "name": "Seguridad de Terminales",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_18.pdf"
+  },
+  {
+    "id": "cert-r-19",
+    "name": "Soporte y seguridad de red",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_19.pdf"
+  },
+  {
+    "id": "cert-r-20",
+    "name": "Gestión de Amenazas Cibernéticas",
+    "institution": "CISCO",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_20.pdf"
+  },
+  {
+    "id": "cert-r-22",
+    "name": "660c08ee19c144ff485d1f28 155035800",
+    "institution": "COMUNIDAD DE MADRID",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_22.pdf"
+  },
+  {
+    "id": "cert-r-23",
+    "name": "6758143ddd79506dfb9c94a1 155035800",
+    "institution": "COMUNIDAD DE MADRID",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_23.pdf"
+  },
+  {
+    "id": "cert-r-24",
+    "name": "AAFF 1. Introduccion a la Inteligencia Artificial",
+    "institution": "COMUNIDAD DE MADRID",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_24.pdf"
+  },
+  {
+    "id": "cert-r-25",
+    "name": "AAFF 2.  La inteligencia artificial como herramien",
+    "institution": "COMUNIDAD DE MADRID",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_25.pdf"
+  },
+  {
+    "id": "cert-r-26",
+    "name": "certificado analisis forense fundaula",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_26.pdf"
+  },
+  {
+    "id": "cert-r-27",
+    "name": "certificado Ciberseguridad en cloud fundaula",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_27.pdf"
+  },
+  {
+    "id": "cert-r-28",
+    "name": "certificado pentesting fundaula",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_28.pdf"
+  },
+  {
+    "id": "cert-r-29",
+    "name": "Fundamentos de Ciberseguridad I",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_29.pdf"
+  },
+  {
+    "id": "cert-r-30",
+    "name": "Fundamentos de Ciberseguridad II",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_30.pdf"
+  },
+  {
+    "id": "cert-r-35",
+    "name": "Gestion y Gobierno de la Seguridad",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_35.pdf"
+  },
+  {
+    "id": "cert-r-36",
+    "name": "Gestion y Gobierno de la Seguridad certificado fun",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_36.pdf"
+  },
+  {
+    "id": "cert-r-38",
+    "name": "Introduccion a la Programacion",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_38.pdf"
+  },
+  {
+    "id": "cert-r-40",
+    "name": "Introduccion al mundo Digital",
+    "institution": "FANDAULA",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_40.pdf"
+  },
+  {
+    "id": "cert-r-42",
+    "name": "Itinerario Blockchain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_42.pdf"
+  },
+  {
+    "id": "cert-r-43",
+    "name": "Itinerario Business Analytics",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_43.pdf"
+  },
+  {
+    "id": "cert-r-44",
+    "name": "Itinerario Desarrollo web - frameworks",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_44.pdf"
+  },
+  {
+    "id": "cert-r-45",
+    "name": "Itinerario Legaltech",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_45.pdf"
+  },
+  {
+    "id": "cert-r-46",
+    "name": "Itinerario Sistemas Cloud",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_46.pdf"
+  },
+  {
+    "id": "cert-r-47",
+    "name": "Itinerario Sistemas Gestores de Bases de Datos",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_47.pdf"
+  },
+  {
+    "id": "cert-r-81",
+    "name": "Itinerario Desarrollo web, frameworks",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_81.jpg",
+    "pdf": "assets/certificates/rcert_81.jpg"
+  },
+  {
+    "id": "cert-r-48",
+    "name": "Nivel 3 Atencion al cliente digital",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_48.pdf"
+  },
+  {
+    "id": "cert-r-49",
+    "name": "Nivel 3 Blockain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_49.pdf"
+  },
+  {
+    "id": "cert-r-50",
+    "name": "Nivel 3 Business Analytics",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_50.pdf"
+  },
+  {
+    "id": "cert-r-51",
+    "name": "Nivel 3 Frameworks - frontend",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_51.pdf"
+  },
+  {
+    "id": "cert-r-52",
+    "name": "Nivel 3 Generacion de contenidos digitales",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_52.pdf"
+  },
+  {
+    "id": "cert-r-53",
+    "name": "Nivel 3 LegalTech",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_53.pdf"
+  },
+  {
+    "id": "cert-r-54",
+    "name": "Nivel 3 Sistemas Cloud",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_54.pdf"
+  },
+  {
+    "id": "cert-r-55",
+    "name": "Nivel 3 Sistemas gestores de bases de datos efunda",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_55.pdf"
+  },
+  {
+    "id": "cert-r-56",
+    "name": "Nivel 4 Blockchain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_56.pdf"
+  },
+  {
+    "id": "cert-r-57",
+    "name": "Nivel 4 Business Analytics",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_57.pdf"
+  },
+  {
+    "id": "cert-r-58",
+    "name": "Nivel 4 Frameworks - Backend",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_58.pdf"
+  },
+  {
+    "id": "cert-r-59",
+    "name": "Nivel 4 Legaltech",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_59.pdf"
+  },
+  {
+    "id": "cert-r-60",
+    "name": "Nivel 4 Sistemas Cloud",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_60.pdf"
+  },
+  {
+    "id": "cert-r-61",
+    "name": "Nivel 4 Sistemas gestores de bases de datos efunda",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_61.pdf"
+  },
+  {
+    "id": "cert-r-62",
+    "name": "Nivel 5 Blockchain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_62.pdf"
+  },
+  {
+    "id": "cert-r-63",
+    "name": "Nivel 5 Business Analytics",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_63.pdf"
+  },
+  {
+    "id": "cert-r-64",
+    "name": "Nivel 5 Frameworks - Backend Avanzado",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_64.pdf"
+  },
+  {
+    "id": "cert-r-65",
+    "name": "Nivel 5 Legaltech",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_65.pdf"
+  },
+  {
+    "id": "cert-r-66",
+    "name": "Nivel 5 Sistemas Cloud",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_66.pdf"
+  },
+  {
+    "id": "cert-r-67",
+    "name": "Nivel 5 Sistemas gestores de bases de datos efunda",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_67.pdf"
+  },
+  {
+    "id": "cert-r-68",
+    "name": "Nivel 6 Blockchain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_68.pdf"
+  },
+  {
+    "id": "cert-r-69",
+    "name": "Nivel 6 Business Analytics",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_69.pdf"
+  },
+  {
+    "id": "cert-r-70",
+    "name": "Nivel 6 Frameworks - frontend avanzado",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_70.pdf"
+  },
+  {
+    "id": "cert-r-71",
+    "name": "Nivel 6 Legaltech",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_71.pdf"
+  },
+  {
+    "id": "cert-r-72",
+    "name": "Nivel 6 Sistemas cloud",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_72.pdf"
+  },
+  {
+    "id": "cert-r-73",
+    "name": "Nivel 6 Sistemas gestores de bases de datos efunda",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_73.pdf"
+  },
+  {
+    "id": "cert-r-119",
+    "name": "Nivel 3 Blockchain",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_119.jpg",
+    "pdf": "assets/certificates/rcert_119.jpg"
+  },
+  {
+    "id": "cert-r-121",
+    "name": "Nivel 3 Frameworks Frontend",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_121.jpg",
+    "pdf": "assets/certificates/rcert_121.jpg"
+  },
+  {
+    "id": "cert-r-123",
+    "name": "Nivel 6 Frameworks Frontend Avanzado",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_123.jpg",
+    "pdf": "assets/certificates/rcert_123.jpg"
+  },
+  {
+    "id": "cert-r-139",
+    "name": "Ciberseguridad",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_139.jpg",
+    "pdf": "assets/certificates/rcert_139.jpg"
+  },
+  {
+    "id": "cert-r-142",
+    "name": "Creación de Marca personal",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_142.jpg",
+    "pdf": "assets/certificates/rcert_142.jpg"
+  },
+  {
+    "id": "cert-r-183",
+    "name": "Técnicas de venta",
+    "institution": "FUNDAE",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_183.jpg",
+    "pdf": "assets/certificates/rcert_183.jpg"
+  },
+  {
+    "id": "cert-r-75",
+    "name": "Certificado CGSA-CCTV Hikvision",
+    "institution": "HIKVISION",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_75.pdf"
+  },
+  {
+    "id": "cert-r-76",
+    "name": "CGSA-Hikvision Access Control",
+    "institution": "HIKVISION",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_76.pdf"
+  },
+  {
+    "id": "cert-r-77",
+    "name": "CGSA-Hikvision CCTV",
+    "institution": "HIKVISION",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_77.pdf"
+  },
+  {
+    "id": "cert-r-78",
+    "name": "CGSA-Hikvision display",
+    "institution": "HIKVISION",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_78.pdf"
+  },
+  {
+    "id": "cert-r-85",
+    "name": "CertificadoDeFinalizacion Aprende a crear contenid",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_85.pdf"
+  },
+  {
+    "id": "cert-r-86",
+    "name": "CertificadoDeFinalizacion Aprende a editar audio",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_86.pdf"
+  },
+  {
+    "id": "cert-r-87",
+    "name": "CertificadoDeFinalizacion Aprende a trabajar con W",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_87.pdf"
+  },
+  {
+    "id": "cert-r-88",
+    "name": "CertificadoDeFinalizacion Aprende Windows",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_88.pdf"
+  },
+  {
+    "id": "cert-r-89",
+    "name": "CertificadoDeFinalizacion Canva Generacion de imag",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_89.pdf"
+  },
+  {
+    "id": "cert-r-90",
+    "name": "CertificadoDeFinalizacion Como desarrollar una est",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_90.pdf"
+  },
+  {
+    "id": "cert-r-91",
+    "name": "CertificadoDeFinalizacion Conceptos generales de s",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_91.pdf"
+  },
+  {
+    "id": "cert-r-92",
+    "name": "CertificadoDeFinalizacion Creacion de contenido",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_92.pdf"
+  },
+  {
+    "id": "cert-r-93",
+    "name": "CertificadoDeFinalizacion Cybersecurity Awareness",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_93.pdf"
+  },
+  {
+    "id": "cert-r-94",
+    "name": "CertificadoDeFinalizacion Cybersecurity Foundation",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_94.pdf"
+  },
+  {
+    "id": "cert-r-95",
+    "name": "CertificadoDeFinalizacion Developing Your Emotiona",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_95.pdf"
+  },
+  {
+    "id": "cert-r-96",
+    "name": "CertificadoDeFinalizacion Estrategias para salir d",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_96.pdf"
+  },
+  {
+    "id": "cert-r-97",
+    "name": "CertificadoDeFinalizacion Finanzas para pequenas e",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_97.pdf"
+  },
+  {
+    "id": "cert-r-98",
+    "name": "CertificadoDeFinalizacion Fundamentos del analisis",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_98.pdf"
+  },
+  {
+    "id": "cert-r-99",
+    "name": "CertificadoDeFinalizacion Fundamentos empresariale",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_99.pdf"
+  },
+  {
+    "id": "cert-r-100",
+    "name": "CertificadoDeFinalizacion GDPR Implementacion prac",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_100.pdf"
+  },
+  {
+    "id": "cert-r-101",
+    "name": "CertificadoDeFinalizacion Inteligencia emocional e",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_101.pdf"
+  },
+  {
+    "id": "cert-r-102",
+    "name": "CertificadoDeFinalizacion Intrapreneurship y menta",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_102.pdf"
+  },
+  {
+    "id": "cert-r-103",
+    "name": "CertificadoDeFinalizacion Introduccion a la cibers",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_103.pdf"
+  },
+  {
+    "id": "cert-r-104",
+    "name": "CertificadoDeFinalizacion Introduccion a la ISO",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_104.pdf"
+  },
+  {
+    "id": "cert-r-105",
+    "name": "CertificadoDeFinalizacion Introduction to Artifici",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_105.pdf"
+  },
+  {
+    "id": "cert-r-106",
+    "name": "CertificadoDeFinalizacion Microsoft Security Copil",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_106.pdf"
+  },
+  {
+    "id": "cert-r-107",
+    "name": "CertificadoDeFinalizacion Microsoft Teams y Outloo",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_107.pdf"
+  },
+  {
+    "id": "cert-r-108",
+    "name": "CertificadoDeFinalizacion MITRE ATTCK Base de cono",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_108.pdf"
+  },
+  {
+    "id": "cert-r-109",
+    "name": "CertificadoDeFinalizacion Pequeno manual de secret",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_109.pdf"
+  },
+  {
+    "id": "cert-r-110",
+    "name": "CertificadoDeFinalizacion Python Essential Trainin",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_110.pdf"
+  },
+  {
+    "id": "cert-r-111",
+    "name": "CertificadoDeFinalizacion Seguridad de Microsoft e",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_111.pdf"
+  },
+  {
+    "id": "cert-r-112",
+    "name": "CertificadoDeFinalizacion Seguridad informatica In",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_112.pdf"
+  },
+  {
+    "id": "cert-r-113",
+    "name": "CertificadoDeFinalizacion Strategic Negotiation",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_113.pdf"
+  },
+  {
+    "id": "cert-r-114",
+    "name": "CertificadoDeFinalizacion Trabajando con computado",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_114.pdf"
+  },
+  {
+    "id": "cert-r-115",
+    "name": "CertificadoDeFinalizacion Trabajo colaborativo con",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_115.pdf"
+  },
+  {
+    "id": "cert-r-116",
+    "name": "CertificadoDeFinalizacion Video Post Production We",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_116.pdf"
+  },
+  {
+    "id": "cert-r-117",
+    "name": "CertificadoDeFinalizacion WordPress 6 esencial",
+    "institution": "LINKEDIN",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_117.pdf"
+  },
+  {
+    "id": "cert-r-125",
+    "name": "Prevencion de riesgos en puestos de conduccion y t",
+    "institution": "QUIRONPREVENCION",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_125.pdf"
+  },
+  {
+    "id": "cert-r-126",
+    "name": "Programa de formacion en criptoactivos 17704932-38",
+    "institution": "SECRETARIA CRIPTOACTIVOS",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_126.pdf"
+  },
+  {
+    "id": "cert-r-127",
+    "name": "17704932-383",
+    "institution": "SECRETARIA CRIPTOACTIVOS",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_127.pdf"
+  },
+  {
+    "id": "cert-r-128",
+    "name": "Tecnico en mecanica automotriz ATEMA",
+    "institution": "VARIOS",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_128.pdf"
+  },
+  {
+    "id": "cert-r-129",
+    "name": "Certificado Ozain Ciberseguridad",
+    "institution": "THE BRIDGE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_129.pdf"
+  },
+  {
+    "id": "cert-r-130",
+    "name": "Diploma Ozain Ciberseguridad",
+    "institution": "THE BRIDGE",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_130.pdf"
+  },
+  {
+    "id": "cert-r-131",
+    "name": "Analisis forense accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_131.jpg",
+    "pdf": "assets/certificates/rcert_131.jpg"
+  },
+  {
+    "id": "cert-r-132",
+    "name": "Building a Personalized Chatbot with OpenAI and La",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_132.jpg",
+    "pdf": "assets/certificates/rcert_132.jpg"
+  },
+  {
+    "id": "cert-r-133",
+    "name": "Carrera Profesiona de Tecnico en Redes CISCO Netwo",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_133.jpg",
+    "pdf": "assets/certificates/rcert_133.jpg"
+  },
+  {
+    "id": "cert-r-134",
+    "name": "CGSA-Access Control Hikvision",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_134.jpg",
+    "pdf": "assets/certificates/rcert_134.jpg"
+  },
+  {
+    "id": "cert-r-135",
+    "name": "CGSA-CCTV Hikvision",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_135.jpg",
+    "pdf": "assets/certificates/rcert_135.jpg"
+  },
+  {
+    "id": "cert-r-136",
+    "name": "Ciberseguridad en cloud accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_136.jpg",
+    "pdf": "assets/certificates/rcert_136.jpg"
+  },
+  {
+    "id": "cert-r-137",
+    "name": "Ciberseguridad industrial accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_137.jpg",
+    "pdf": "assets/certificates/rcert_137.jpg"
+  },
+  {
+    "id": "cert-r-138",
+    "name": "Ciberseguridad práctica Redes y web linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_138.jpg",
+    "pdf": "assets/certificates/rcert_138.jpg"
+  },
+  {
+    "id": "cert-r-140",
+    "name": "Competencias digitales para profesionales Google",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_140.jpg",
+    "pdf": "assets/certificates/rcert_140.jpg"
+  },
+  {
+    "id": "cert-r-141",
+    "name": "Computer Hardware Basics CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_141.jpg",
+    "pdf": "assets/certificates/rcert_141.jpg"
+  },
+  {
+    "id": "cert-r-143",
+    "name": "Cyber Threat Management CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_143.jpg",
+    "pdf": "assets/certificates/rcert_143.jpg"
+  },
+  {
+    "id": "cert-r-144",
+    "name": "Data Analytics Essentials CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_144.jpg",
+    "pdf": "assets/certificates/rcert_144.jpg"
+  },
+  {
+    "id": "cert-r-145",
+    "name": "Developing Your Emotional Intelligence Linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_145.jpg",
+    "pdf": "assets/certificates/rcert_145.jpg"
+  },
+  {
+    "id": "cert-r-146",
+    "name": "Digital Awareness CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_146.jpg",
+    "pdf": "assets/certificates/rcert_146.jpg"
+  },
+  {
+    "id": "cert-r-147",
+    "name": "Discovering Entrepreneurship cisco",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_147.jpg",
+    "pdf": "assets/certificates/rcert_147.jpg"
+  },
+  {
+    "id": "cert-r-148",
+    "name": "Domina la IA con Gemini United Latino Students Ass",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_148.jpg",
+    "pdf": "assets/certificates/rcert_148.jpg"
+  },
+  {
+    "id": "cert-r-149",
+    "name": "EF SET English",
+    "institution": "IDIOMAS",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_149.jpg",
+    "pdf": "assets/certificates/rcert_149.jpg"
+  },
+  {
+    "id": "cert-r-150",
+    "name": "Endpoint Security CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_150.jpg",
+    "pdf": "assets/certificates/rcert_150.jpg"
+  },
+  {
+    "id": "cert-r-151",
+    "name": "English for IT 1 CISCO",
+    "institution": "IDIOMAS",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_151.jpg",
+    "pdf": "assets/certificates/rcert_151.jpg"
+  },
+  {
+    "id": "cert-r-152",
+    "name": "Estrategias para buscar empleo en internet ODILO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_152.pdf"
+  },
+  {
+    "id": "cert-r-153",
+    "name": "Ethical Hacker CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_153.jpg",
+    "pdf": "assets/certificates/rcert_153.jpg"
+  },
+  {
+    "id": "cert-r-154",
+    "name": "Facturación electrónica ODILO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": "assets/certificates/rcert_154.pdf"
+  },
+  {
+    "id": "cert-r-155",
+    "name": "Flexibilidad - Inicial accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_155.jpg",
+    "pdf": "assets/certificates/rcert_155.jpg"
+  },
+  {
+    "id": "cert-r-156",
+    "name": "Flexibilidad - Intermedio accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_156.jpg",
+    "pdf": "assets/certificates/rcert_156.jpg"
+  },
+  {
+    "id": "cert-r-157",
+    "name": "Flexibilidad avanzado accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_157.jpg",
+    "pdf": "assets/certificates/rcert_157.jpg"
+  },
+  {
+    "id": "cert-r-158",
+    "name": "Fundamentos de ciberseguridad II accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_158.jpg",
+    "pdf": "assets/certificates/rcert_158.jpg"
+  },
+  {
+    "id": "cert-r-159",
+    "name": "Fundamentos de Ciberseguridad I accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_159.jpg",
+    "pdf": "assets/certificates/rcert_159.jpg"
+  },
+  {
+    "id": "cert-r-160",
+    "name": "Fundamentos de ciberseguridad Linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_160.jpg",
+    "pdf": "assets/certificates/rcert_160.jpg"
+  },
+  {
+    "id": "cert-r-161",
+    "name": "Gestion y gobierno de la seguridad accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_161.jpg",
+    "pdf": "assets/certificates/rcert_161.jpg"
+  },
+  {
+    "id": "cert-r-162",
+    "name": "Introduccion a la Inteligencia Artificial linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_162.jpg",
+    "pdf": "assets/certificates/rcert_162.jpg"
+  },
+  {
+    "id": "cert-r-163",
+    "name": "Introduccion a la programacion accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_163.jpg",
+    "pdf": "assets/certificates/rcert_163.jpg"
+  },
+  {
+    "id": "cert-r-164",
+    "name": "Introduccion al mundo digital accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_164.jpg",
+    "pdf": "assets/certificates/rcert_164.jpg"
+  },
+  {
+    "id": "cert-r-165",
+    "name": "Introducción a la ISO 27000 y sus estándares de se",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_165.jpg",
+    "pdf": "assets/certificates/rcert_165.jpg"
+  },
+  {
+    "id": "cert-r-166",
+    "name": "Introduction to Cybersecurity CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_166.jpg",
+    "pdf": "assets/certificates/rcert_166.jpg"
+  },
+  {
+    "id": "cert-r-167",
+    "name": "Introduction to Data Science CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_167.jpg",
+    "pdf": "assets/certificates/rcert_167.jpg"
+  },
+  {
+    "id": "cert-r-168",
+    "name": "Introduction to IoT CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_168.jpg",
+    "pdf": "assets/certificates/rcert_168.jpg"
+  },
+  {
+    "id": "cert-r-170",
+    "name": "Junior Cybersecurity Analyst Career Path CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_170.jpg",
+    "pdf": "assets/certificates/rcert_170.jpg"
+  },
+  {
+    "id": "cert-r-171",
+    "name": "Microsoft Copilot para Seguridad linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_171.jpg",
+    "pdf": "assets/certificates/rcert_171.jpg"
+  },
+  {
+    "id": "cert-r-172",
+    "name": "MITRE ATT&CK Base de conocimiento de cibersegurida",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_172.jpg",
+    "pdf": "assets/certificates/rcert_172.jpg"
+  },
+  {
+    "id": "cert-r-173",
+    "name": "Navega de forma segura en internet accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_173.jpg",
+    "pdf": "assets/certificates/rcert_173.jpg"
+  },
+  {
+    "id": "cert-r-174",
+    "name": "Network Defense CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_174.jpg",
+    "pdf": "assets/certificates/rcert_174.jpg"
+  },
+  {
+    "id": "cert-r-175",
+    "name": "Networking Basics CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_175.jpg",
+    "pdf": "assets/certificates/rcert_175.jpg"
+  },
+  {
+    "id": "cert-r-176",
+    "name": "Operating Systems Basics CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_176.jpg",
+    "pdf": "assets/certificates/rcert_176.jpg"
+  },
+  {
+    "id": "cert-r-177",
+    "name": "Organizacion propia - inicial accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_177.jpg",
+    "pdf": "assets/certificates/rcert_177.jpg"
+  },
+  {
+    "id": "cert-r-178",
+    "name": "pentesting accenture",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_178.jpg",
+    "pdf": "assets/certificates/rcert_178.jpg"
+  },
+  {
+    "id": "cert-r-179",
+    "name": "Persuadir a los demás Linkedin",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_179.jpg",
+    "pdf": "assets/certificates/rcert_179.jpg"
+  },
+  {
+    "id": "cert-r-180",
+    "name": "Python Essentials 1 CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_180.jpg",
+    "pdf": "assets/certificates/rcert_180.jpg"
+  },
+  {
+    "id": "cert-r-181",
+    "name": "Seguridad informática Investigación y respuesta Li",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_181.jpg",
+    "pdf": "assets/certificates/rcert_181.jpg"
+  },
+  {
+    "id": "cert-r-182",
+    "name": "Soporte y Seguridad de Red Cisco Networkin Academy",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_182.jpg",
+    "pdf": "assets/certificates/rcert_182.jpg"
+  },
+  {
+    "id": "cert-r-184",
+    "name": "Using Computer and Mobile Devices CISCO",
+    "institution": "LICENCIAS Y CERTIFICACIONES",
+    "date": "2010 - 2024",
+    "image": "assets/certificates/rcert_184.jpg",
+    "pdf": "assets/certificates/rcert_184.jpg"
+  },
+  {
+    "id": "cert-text-1",
+    "name": "GCSA-Access Control (asociado de seguridad general asociado",
+    "institution": "VARIOS",
+    "date": "2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-2",
+    "name": "GCSA-CCTV (asociado de seguridad general asociado",
+    "institution": "VARIOS",
+    "date": "2024",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-3",
+    "name": "Cursando Certificación en Ingeniería de sistemas de seguridad e inteligencia Electrónicos",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-4",
+    "name": "Curso Fundamentos de la programación con Python",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-5",
+    "name": "Curso Introducción a la Programación",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-6",
+    "name": "Fundamentos de la Ciberseguridad",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-7",
+    "name": "Gestión y gobierno de la seguridad",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-8",
+    "name": "Herramientas de informática forense aplicados a Computadores y tecnología móvil",
+    "institution": "VARIOS",
+    "date": "2023",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-9",
+    "name": "Reglamento de Instalaciones térmicas en Edificios (falta presentar certificación",
+    "institution": "VARIOS",
+    "date": "2022",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-10",
+    "name": "Protege tu negocio: ciberseguridad en el teletrabajo",
+    "institution": "VARIOS",
+    "date": "2021",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-11",
+    "name": "Curso de Criptomonedas Inversiones y Finanzas. Bitcoins yTecnologia Blockchain",
+    "institution": "VARIOS",
+    "date": "2019",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-12",
+    "name": "Blockchain and Fintech basics, applications and limit",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-13",
+    "name": "Criptomonedas, mundo del blockchain y del trading",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-14",
+    "name": "Massachusetts Institute of Technology",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-15",
+    "name": "Circuits and Electronics 1: Basic Circuit Analysi",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-17",
+    "name": "Introduction to computer Science and Programming",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-18",
+    "name": "Instalación de Infraestructura de GPUS orientados a la Minería Digital",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-19",
+    "name": "Conviertete en Community Manager",
+    "institution": "VARIOS",
+    "date": "2018",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-20",
+    "name": "Data Science: R Basic",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-21",
+    "name": "CS50 Computer science for business professional",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-22",
+    "name": "CS50 Understanding Technology",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-23",
+    "name": "Logic and computational Thinking",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-24",
+    "name": "Introduction to Artificial Intelligence",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-25",
+    "name": "IT Support: Fundamental",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-26",
+    "name": "How Virtual reality work",
+    "institution": "VARIOS",
+    "date": "2017",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-27",
+    "name": "The CISO’S view",
+    "institution": "VARIOS",
+    "date": "2016",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-28",
+    "name": "Building Cybersecurity Infraestructure",
+    "institution": "VARIOS",
+    "date": "2016",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-29",
+    "name": "Introducción a los Sistemas de información del siglo",
+    "institution": "VARIOS",
+    "date": "2016",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-30",
+    "name": "Principios del Coaching Empresarial",
+    "institution": "VARIOS",
+    "date": "2014",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-31",
+    "name": "Diseño de páginas web y diseño gráfico bajo Corel suite",
+    "institution": "VARIOS",
+    "date": "2013",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-32",
+    "name": "Diagnostico electrónico de microcomputadore",
+    "institution": "VARIOS",
+    "date": "2012",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-33",
+    "name": "Cisco Certified Network Associate",
+    "institution": "VARIOS",
+    "date": "2011",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-34",
+    "name": "Topologías de red WIFI a larga distancia, instalación de antenas",
+    "institution": "VARIOS",
+    "date": "2011",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-35",
+    "name": "Diseño gráfico nivel medio – avanzado",
+    "institution": "VARIOS",
+    "date": "2010",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-36",
+    "name": "Diseñador Grafico",
+    "institution": "VARIOS",
+    "date": "2009",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-37",
+    "name": "Instalador de sistemas blindado",
+    "institution": "VARIOS",
+    "date": "2009",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-38",
+    "name": "Instalador de sistemas de seguridad CCTV analógico",
+    "institution": "VARIOS",
+    "date": "2008",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-39",
+    "name": "Diseñador gráfico",
+    "institution": "VARIOS",
+    "date": "2007",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-40",
+    "name": "Programación",
+    "institution": "VARIOS",
+    "date": "2006",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-41",
+    "name": "Especialización en servicio HP orientado a impresora Láser e Inkjet",
+    "institution": "VARIOS",
+    "date": "2005",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-42",
+    "name": "Técnico en redes y cableado estructurado",
+    "institution": "VARIOS",
+    "date": "2004-2003",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-43",
+    "name": "Electrónica Básica",
+    "institution": "VARIOS",
+    "date": "2002",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-44",
+    "name": "Operador Windows",
+    "institution": "VARIOS",
+    "date": "2001",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-45",
+    "name": "Arquitectura del computador",
+    "institution": "VARIOS",
+    "date": "2000",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  },
+  {
+    "id": "cert-text-46",
+    "name": "Operador de Micros Windows",
+    "institution": "VARIOS",
+    "date": "1999",
+    "image": "assets/images/cursosycertificados.jpg",
+    "pdf": ""
+  }
+]

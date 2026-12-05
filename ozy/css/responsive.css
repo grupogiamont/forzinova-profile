@@ -1,0 +1,109 @@
+/* Responsive Design */
+
+/* Large screens */
+@media (max-width: 1440px) {
+    .container {
+        max-width: 1024px;
+    }
+}
+
+/* Tablets / Laptops */
+@media (max-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+    .about-image-container {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    .project-row {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .project-row:nth-child(even) {
+        direction: ltr;
+    }
+    .contact-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .nav-links, .nav-actions .btn-outline {
+        display: none; /* Handled by mobile menu */
+    }
+    .mobile-only {
+        display: block;
+    }
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .glitch-text {
+        font-size: 2.5rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+    .timeline-item {
+        padding-left: 2rem;
+    }
+    .timeline-dot {
+        left: -1.8rem;
+    }
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    /* Mobile Menu Overlay */
+    .mobile-menu-overlay {
+        background: rgba(5, 11, 20, 0.95);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+    }
+
+    body.light-mode .mobile-menu-overlay {
+        background: rgba(245, 248, 252, 0.95);
+    }
+
+    .mobile-menu-overlay .nav-link {
+        font-size: 1.5rem;
+    }
+    
+    /* Hamburger Icon */
+    .hamburger {
+        width: 24px;
+        height: 2px;
+        background: var(--text-primary);
+        position: relative;
+        transition: all 0.3s;
+    }
+    .hamburger::before, .hamburger::after {
+        content: '';
+        position: absolute;
+        width: 24px;
+        height: 2px;
+        background: var(--text-primary);
+        left: 0;
+        transition: all 0.3s;
+    }
+    .hamburger::before { top: -8px; }
+    .hamburger::after { top: 8px; }
+    
+    .icon-btn.active .hamburger { background: transparent; }
+    .icon-btn.active .hamburger::before { transform: rotate(45deg); top: 0; }
+    .icon-btn.active .hamburger::after { transform: rotate(-45deg); top: 0; }
+}
+
+@media (max-width: 414px) {
+    .container { padding: 0 1rem; }
+    .section-card { padding: 1.5rem; }
+}

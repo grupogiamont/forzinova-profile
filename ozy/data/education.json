@@ -1,0 +1,117 @@
+[
+  {
+    "id": "edu-master",
+    "year": "May 2024 - May 2025",
+    "title": "Magister Scientiae en Ciberseguridad, Ciberdelito y Ciberdelincuencia",
+    "title_en": "Master's Degree (Magister Scientiae) in Cybersecurity, Cybercrime, and Cyber-delinquency",
+    "institution": "Instituto Internacional de Estudios Globales para el Desarrollo Humano",
+    "institution_en": "International Institute of Global Studies for Human Development",
+    "description": ""
+  },
+  {
+    "id": "edu-0",
+    "year": "Abr 2021 – Abr 2024",
+    "year_en": "Apr 2021 – Apr 2024",
+    "title": "Grado en Servicio Policial, Criminal",
+    "title_en": "Degree in Police and Criminal Justice Service",
+    "institution": "Universidad Nacional Experimental de la Seguridad",
+    "institution_en": "National Experimental University of Security",
+    "description": "Formación integral para el servicio policial. Cubre áreas como legislación, técnicas de investigación, seguridad ciudadana, derechos humanos y manejo de situaciones de crisis. Prepara a los estudiantes para desempeñarse con ética, responsabilidad y eficacia en cuerpos policiales y de seguridad pública.",
+    "description_en": "Comprehensive training for police service. Covers areas such as legislation, investigative techniques, public safety, human rights, and crisis management. Prepares students to perform with ethics, responsibility, and effectiveness in police and public security forces."
+  },
+  {
+    "id": "edu-blockchain",
+    "year": "2017 – 2018",
+    "title": "Formación en Sistemas Blockchain, Fintech y Criptoactivos",
+    "title_en": "Training in Blockchain Systems, Fintech, and Crypto Assets",
+    "institution": "Programa especial del Ministerio de Ciencia y Tecnología y Ministerio de la Defensa",
+    "institution_en": "Special program by the Ministry of Science and Technology and the Ministry of Defense",
+    "description": ""
+  },
+  {
+    "id": "edu-1",
+    "year": "2016 – 2017",
+    "title": "Especialista en Sistemas de Minería digital y Criptomonedas",
+    "title_en": "Specialist in Digital Mining Systems and Cryptocurrencies",
+    "institution": "Academia de capacitación Online",
+    "institution_en": "Online Training Academy",
+    "description": ""
+  },
+  {
+    "id": "edu-2",
+    "year": "2013 – 2014",
+    "title": "Técnico en sistemas de impresión Láser e Inkjet",
+    "title_en": "Technician in Laser and Inkjet Printing Systems",
+    "institution": "HP Costa Rica",
+    "description": ""
+  },
+  {
+    "id": "edu-3",
+    "year": "2011 – 2013",
+    "title": "Ingeniería en Redes",
+    "title_en": "Network Engineering",
+    "institution": "Centro Avanzado de Estudios Informáticos (Edo. Miranda - Venezuela)",
+    "institution_en": "Advanced Center for Computer Studies (Miranda State - Venezuela)",
+    "description": ""
+  },
+  {
+    "id": "edu-4",
+    "year": "2007 - 2009",
+    "title": "Ingeniería en Telecomunicaciones (Cursado 4 Semestres)",
+    "title_en": "Telecommunications Engineering (4 Semesters Completed)",
+    "institution": "Universidad Santa María, Caracas, Distrito Capital",
+    "institution_en": "Santa María University, Caracas, Capital District",
+    "description": ""
+  },
+  {
+    "id": "edu-5",
+    "year": "2010 – 2011",
+    "title": "Diseñador gráfico",
+    "title_en": "Graphic Designer",
+    "institution": "Centro de Diseño Digital, San Antonio de los Altos, Edo. Miranda",
+    "institution_en": "Digital Design Center, San Antonio de los Altos, Miranda State",
+    "description": ""
+  },
+  {
+    "id": "edu-7",
+    "year": "2004 – 2005",
+    "title": "Técnico medio en mecánica Automotriz",
+    "title_en": "Mid-level Technician in Automotive Mechanics",
+    "institution": "Academia ATEMA, Bello monte, Caracas, Distrito Capital",
+    "institution_en": "ATEMA Academy, Bello Monte, Caracas, Capital District",
+    "description": ""
+  },
+  {
+    "id": "edu-8",
+    "year": "2003 – 2004",
+    "title": "Técnico en reparación de Telefonía Celular",
+    "title_en": "Technician in Cell Phone Repair",
+    "institution": "Academia Simón Bolívar",
+    "description": ""
+  },
+  {
+    "id": "edu-9",
+    "year": "2002 – 2003",
+    "title": "Técnico en electrónica e Instalador de Micros",
+    "title_en": "Technician in Electronics and Computer (Micro) Installation",
+    "institution": "Academia Simón Bolívar",
+    "description": ""
+  },
+  {
+    "id": "edu-10",
+    "year": "2000 – 2001",
+    "title": "Técnico Operador de computadores I, II, III y avanzado",
+    "title_en": "Computer Operator Technician I, II, III, and Advanced",
+    "institution": "Academia Simón Bolívar",
+    "description": ""
+  },
+  {
+    "id": "edu-6",
+    "year": "1999 – 2006",
+    "title": "Bachiller en Ciencias",
+    "title_en": "High School Diploma in Sciences",
+    "institution": "UE Dr. José María Vargas. Carrizal, Estado Miranda",
+    "institution_en": "UE Dr. José María Vargas School, Carrizal, Miranda State",
+    "description": ""
+  }
+]

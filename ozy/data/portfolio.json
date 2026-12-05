@@ -1,0 +1,63 @@
+[
+  {
+    "id": "port-2",
+    "title": "Crypto Mining Infrastructure",
+    "category": "Infraestructura & Blockchain",
+    "category_en": "Infrastructure & Blockchain",
+    "image": "assets/images/crypto_mining_rigs.png",
+    "description": "Diseño, ensamblaje y monitorización remota de RIGs de minería GPU/ASIC para Bitcoin y Ethereum con optimización de hash rate y consumo eléctrico.",
+    "description_en": "Design, assembly, and remote monitoring of GPU/ASIC mining rigs for Bitcoin and Ethereum with hash rate and power consumption optimization.",
+    "technologies": [
+      "Linux",
+      "ASIC",
+      "GPU Overclocking",
+      "Hardware",
+      "Redes"
+    ],
+    "results": "Alta eficiencia operativa",
+    "results_en": "High operational efficiency",
+    "link": "#",
+    "github": "#"
+  },
+  {
+    "id": "port-3",
+    "title": "Print3D E-Commerce Platform",
+    "category": "Desarrollo Web",
+    "category_en": "Web Development",
+    "image": "assets/images/print3d_ecommerce.png",
+    "description": "Plataforma digital para la exhibición y comercio electrónico directo de modelos, piezas y productos impresos en tres dimensiones.",
+    "description_en": "Digital platform for showcasing and direct e-commerce of 3D-printed models, parts, and products.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Three.js",
+      "Tailwind CSS",
+      "Stripe"
+    ],
+    "results": "Onboarding automatizado",
+    "results_en": "Automated onboarding",
+    "link": "#",
+    "github": "#"
+  },
+  {
+    "id": "port-4",
+    "title": "Seguridad Electrónica y CCTV",
+    "title_en": "Electronic Security and CCTV",
+    "category": "Infraestructura & Telecomunicaciones",
+    "category_en": "Infrastructure & Telecommunications",
+    "image": "assets/images/telecom_cctv_infra.png",
+    "description": "Despliegue perimetral de cableado estructurado, redes de servidores y cámaras de vigilancia IP con sistemas de control de accesoHikvision para corporaciones.",
+    "description_en": "Perimeter deployment of structured cabling, server networks, and IP surveillance cameras with Hikvision access-control systems for corporations.",
+    "technologies": [
+      "CCTV",
+      "Hikvision",
+      "Cableado Estructurado",
+      "Switches",
+      "Windows Server"
+    ],
+    "results": "Monitoreo permanente 24/7",
+    "results_en": "24/7 continuous monitoring",
+    "link": "#",
+    "github": "#"
+  }
+]
