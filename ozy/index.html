@@ -1,348 +1,135 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Digital Creative and Technology Professional Portfolio">
-    <title>Future Professional Identity</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=4">
-    <link rel="stylesheet" href="css/components.css?v=7">
-    <link rel="stylesheet" href="css/animations.css?v=4">
-    <link rel="stylesheet" href="css/responsive.css?v=5">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ozain Giannelli · Arquitecto de software y ciberseguridad</title>
+<meta name="description" content="Ozain Giannelli, arquitecto de software y ciberseguridad en Madrid. 27 años de trayectoria: infraestructura crítica, seguridad electrónica, blockchain, desarrollo y ciberseguridad.">
+<meta name="theme-color" content="#050a14">
+<link rel="canonical" href="https://profile.forzinova.com/ozy/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ozain Giannelli · Arquitecto de software y ciberseguridad">
+<meta property="og:description" content="27 años de tecnología, de Caracas a Madrid.">
+<meta property="og:url" content="https://profile.forzinova.com/ozy/">
+<meta property="og:image" content="https://profile.forzinova.com/ozy/assets/images/ozain.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 90,27 90,73 50,96 10,73 10,27' fill='none' stroke='%23e8c44a' stroke-width='8'/%3E%3Cpolygon points='50,26 69,37 69,63 50,74 31,63 31,37' fill='%23e8c44a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/perfil.css?v=1">
 </head>
-<body class="dark-mode">
-    
-    <!-- Custom Cursor -->
-    <div id="custom-cursor" class="cursor-dot"></div>
-    <div id="custom-cursor-outline" class="cursor-outline"></div>
+<body>
+<script>try { const t = localStorage.getItem('fz-tema'); if (t === 'claro') document.documentElement.dataset.tema = 'claro'; const l = localStorage.getItem('ozy-idioma'); if (l === 'en') document.documentElement.lang = 'en'; } catch (e) {}</script>
+<canvas id="fondo" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="fzOro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset=".22" stop-color="#f3d36b"/><stop offset=".5" stop-color="#9c7412"/><stop offset=".72" stop-color="#f6dc80"/><stop offset="1" stop-color="#7a5a0c"/></linearGradient>
+<linearGradient id="fzVid" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#2a2f40" stop-opacity=".9"/><stop offset=".5" stop-color="#0e1220" stop-opacity=".88"/><stop offset="1" stop-color="#3a2c08" stop-opacity=".9"/></linearGradient>
+<linearGradient id="fzRefl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="fzLuz" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#e8c44a" stop-opacity=".45"/><stop offset="1" stop-color="#e8c44a" stop-opacity="0"/></radialGradient>
+</defs></svg>
 
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="preloader-content">
-            <h2 id="preloader-initials">OG</h2>
-            <p data-i18n="loading">CARGANDO EXPERIENCIA</p>
-            <div class="progress-bar-container">
-                <div class="progress-bar" id="progress-bar"></div>
-            </div>
-            <div class="progress-text" id="progress-text">0%</div>
-        </div>
+<a class="saltar" href="#principal" data-t="saltar">Saltar al contenido</a>
+
+<header class="cab">
+  <a class="marca" href="#inicio"><span class="logo" data-hex="logo"></span><span class="marca-txt">Ozain Giannelli</span></a>
+  <nav aria-label="Principal" data-t-aria="nav">
+    <a href="#trayectoria" data-t="nTray">Trayectoria</a><a href="#casos" data-t="nCasos">Casos</a><a href="#clientes" data-t="nClientes">Clientes</a><a href="#formacion" data-t="nForm">Formación</a>
+  </nav>
+  <div class="cab-der">
+    <button class="idioma" id="idioma" type="button" aria-label="Change language to English">EN</button>
+    <button class="tema-btn" id="temaBtn" type="button" aria-pressed="false" aria-label="Cambiar a tema claro"><svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a.6.6 0 0 0-.8-.7A9.5 9.5 0 1 0 20.9 15.4a.6.6 0 0 0-.7-.8z"/></svg><svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></g></svg></button>
+    <a class="btn" href="mailto:contacto@forzinova.com" data-t="hablemos">Hablemos</a>
+  </div>
+</header>
+
+<main id="principal">
+  <!-- Portada -->
+  <section class="portada" id="inicio">
+    <div class="portada-txt">
+      <p class="antetitulo" data-t="antetitulo">Arquitecto de software y ciberseguridad · Madrid</p>
+      <h1><span data-t="h1a">De reparar ordenadores</span><br><em data-t="h1b">a blindar infraestructuras.</em></h1>
+      <p class="sub" data-t="sub">Ozain Giannelli. 27 años construyendo tecnología que aguanta: de Caracas a Madrid, del taller a la nube.</p>
+      <div class="acciones"><a class="btn" href="#trayectoria" data-t="verTray">Recorrer mi trayectoria</a><a class="btn hueco" href="assets/documents/CV.pdf" download data-t="cv">Descargar CV</a></div>
     </div>
-
-    <!-- Backgrounds -->
-    <canvas id="particles-canvas"></canvas>
-
-    <!-- Navigation -->
-    <nav id="navbar" class="glass-nav">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#hero" class="logo-text"></a>
-            </div>
-            
-            <div class="nav-links">
-                <a href="#hero" class="nav-link active" data-i18n="nav_home">Inicio</a>
-                <a href="#about" class="nav-link" data-i18n="nav_about">Sobre mí</a>
-                <a href="#experience" class="nav-link" data-i18n="nav_experience">Experiencia</a>
-                <a href="#academic" class="nav-link" data-i18n="nav_academic">Académica</a>
-                <a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">Portafolio</a>
-                <a href="#projects" class="nav-link" data-i18n="nav_projects">Proyectos</a>
-                <a href="#clients" class="nav-link" data-i18n="nav_clients">Clientes</a>
-                <a href="#certificates" class="nav-link" data-i18n="nav_certificates">Certificados</a>
-            </div>
-
-            <div class="nav-actions">
-                <a href="#contact" class="btn btn-outline btn-sm magnetic" data-i18n="nav_contact">Contacto</a>
-                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
-                    <span class="icon-moon">🌙</span>
-                </button>
-                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language">
-                    <span id="lang-text">Inglés</span>
-                </button>
-                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
-                    <div class="hamburger"></div>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="mobile-menu-overlay">
-        <!-- Inyectado via JS -->
+    <div class="retrato" aria-hidden="true">
+      <div class="retrato-panal"></div>
+      <div class="retrato-hex"><img src="assets/images/ozain.jpg" alt="" width="640" height="640"></div>
     </div>
+    <ul class="cifras" id="cifras"></ul>
+  </section>
 
-    <main>
-        <!-- Hero Section -->
-        <header id="hero" class="section hero-section">
-            <div id="three-container"></div>
-            <div class="hero-content">
-                <h1 class="glitch-text" id="hero-name" data-text="Ozain Giannelli">Ozain Giannelli</h1>
-                <h2 class="hero-subtitle" id="hero-title">DIGITAL CREATIVE / TECHNOLOGY PROFESSIONAL</h2>
-                <p class="hero-bio" id="hero-bio">Construyendo soluciones que conectan tecnología, creatividad e innovación.</p>
-                <div class="hero-buttons">
-                    <a href="#sections-menu" class="btn btn-primary magnetic"><span data-i18n="btn_explore">EXPLORAR MI PERFIL</span> →</a>
-                    <a href="assets/documents/CV.pdf" target="_blank" class="btn btn-outline magnetic"><span data-i18n="btn_resume">DESCARGAR CV</span> ↓</a>
-                </div>
-                <div class="hero-share">
-                    <span class="hero-share-label" data-i18n="share_label">Compartir:</span>
-                    <a id="share-whatsapp" class="share-btn" href="#" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.75 13.4L3 21l3.72-1.28a8.9 8.9 0 0 0 4.32 1.1h.01a8.94 8.94 0 0 0 8.94-8.94 8.86 8.86 0 0 0-2.4-5.56ZM12.05 19.1a7.4 7.4 0 0 1-3.78-1.04l-.27-.16-2.24.77.75-2.2-.18-.28a7.42 7.42 0 1 1 13.8-3.85 7.44 7.44 0 0 1-7.9 6.76Zm4.08-5.56c-.22-.11-1.32-.65-1.53-.73-.2-.08-.35-.11-.5.11-.15.22-.57.73-.7.88-.13.15-.26.16-.48.05a6.07 6.07 0 0 1-1.79-1.1 6.7 6.7 0 0 1-1.24-1.55c-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.04-.28-.02-.39-.05-.11-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.38h-.43a.83.83 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.86c0 1.1.8 2.16.91 2.31.11.15 1.57 2.4 3.8 3.36.53.23.94.36 1.27.47.53.17 1.01.14 1.4.09.43-.06 1.32-.54 1.5-1.06.19-.52.19-.96.13-1.06-.05-.09-.2-.15-.42-.26Z"/></svg>
-                    </a>
-                    <a id="share-email" class="share-btn" href="#" aria-label="Enviar por correo">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-                    </a>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
-            </div>
-        </header>
-
-        <!-- Sections Menu -->
-        <section id="sections-menu" class="section grid-section">
-            <div class="container">
-                <div class="cards-grid">
-                    <!-- Tarjeta 1 -->
-                    <a href="#about" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_01">01</div>
-                        <div class="card-icon">
-                            <img src="assets/images/profile-placeholder.jpg" alt="Sobre Mí" data-i18n-alt="title_about" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_about">SOBRE MÍ</h3>
-                    </a>
-                    <!-- Tarjeta 2 -->
-                    <a href="#experience" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_02">02</div>
-                        <div class="card-icon">
-                            <img src="assets/images/experiencialaboral.jpg" alt="Experiencia Laboral" data-i18n-alt="title_experience" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_experience">EXPERIENCIA LABORAL</h3>
-                    </a>
-                    <!-- Tarjeta 3 -->
-                    <a href="#academic" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_03">03</div>
-                        <div class="card-icon">
-                            <img src="assets/images/experiencia academica.jpg" alt="Experiencia Académica" data-i18n-alt="title_academic" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_academic">EXPERIENCIA ACADÉMICA</h3>
-                    </a>
-                    <!-- Tarjeta 4 -->
-                    <a href="#portfolio" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_04">04</div>
-                        <div class="card-icon">
-                            <img src="assets/images/portafolio.jpg" alt="Portafolio" data-i18n-alt="title_portfolio" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_portfolio">PORTAFOLIO</h3>
-                    </a>
-                    <!-- Tarjeta 5 -->
-                    <a href="#certificates" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_05">05</div>
-                        <div class="card-icon">
-                            <img src="assets/images/cursosycertificados.jpg" alt="Cursos y Certificados" data-i18n-alt="title_certificates" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_certificates">CURSOS & CERTIFICADOS</h3>
-                    </a>
-                    <!-- Tarjeta 6 -->
-                    <a href="#projects" class="section-card tilt-card">
-                        <div class="card-number" data-i18n="section_06">06</div>
-                        <div class="card-icon">
-                            <img src="assets/images/proyectos.jpg" alt="Proyectos" data-i18n-alt="title_projects" style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px; margin-bottom: 0;">
-                        </div>
-                        <h3 data-i18n="title_projects">PROYECTOS</h3>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section about-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-number" data-i18n="section_01">01</span>
-                    <h2 class="section-title" data-i18n="title_about">SOBRE MÍ</h2>
-                </div>
-                <div class="about-content">
-                    <div class="about-text-container">
-                        <p id="about-text" class="about-bio"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="section timeline-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-number" data-i18n="section_02">02</span>
-                    <h2 class="section-title" data-i18n="title_experience">EXPERIENCIA LABORAL</h2>
-                </div>
-                <div class="timeline-container" id="experience-timeline">
-                    <!-- Inyectado via JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Academic Section -->
-        <section id="academic" class="section timeline-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-number" data-i18n="section_03">03</span>
-                    <h2 class="section-title" data-i18n="title_academic">EXPERIENCIA ACADÉMICA</h2>
-                </div>
-                <div class="timeline-container" id="academic-timeline">
-                    <!-- Inyectado via JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio Section -->
-        <section id="portfolio" class="section portfolio-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-number" data-i18n="section_04">04</span>
-                    <h2 class="section-title" data-i18n="title_portfolio">PORTAFOLIO</h2>
-                </div>
-                <div class="portfolio-grid masonry" id="portfolio-grid">
-                    <!-- Inyectado via JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Certificates Section -->
-        <section id="certificates" class="section certificates-section">
-            <div class="container">
-                <div class="section-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem;">
-                    <div>
-                        <span class="section-number" data-i18n="section_05">05</span>
-                        <h2 class="section-title" data-i18n="title_certificates">CURSOS & CERTIFICADOS</h2>
-                    </div>
-                    <button id="view-toggle-btn" class="btn btn-outline btn-sm magnetic" style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem;">
-                        <span id="view-toggle-icon" style="display: flex; align-items: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></span> <span id="view-toggle-text">Ver en formato lista</span>
-                    </button>
-                </div>
-                <div class="certificates-slider" id="certificates-container">
-                    <!-- Inyectado via JS -->
-                </div>
-                <div class="certificates-accordion" id="certificates-accordion" style="display: none;">
-                    <!-- Inyectado via JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- 06 - PROYECTOS -->
-        <section id="projects" class="section">
-            <div class="container">
-                <h2 class="section-title fade-in"><span class="accent">06 —</span> <span data-i18n="title_projects">PROYECTOS DESTACADOS</span></h2>
-                <div id="projects-container" class="projects-container">
-                    <!-- Proyectos inyectados vía JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- 07 - CLIENTES -->
-        <section id="clients" class="section">
-            <div class="container">
-                <h2 class="section-title fade-in"><span class="accent">07 —</span> <span data-i18n="title_clients">CLIENTES</span></h2>
-                <div id="clients-container" class="clients-grid">
-                    <!-- Clientes inyectados vía JS -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section contact-section">
-            <div class="container">
-                <div class="contact-card glass-panel">
-                    <div class="contact-info-side">
-                        <h2 data-i18n="contact_title">LET'S CONNECT</h2>
-                        <h3 data-i18n="contact_subtitle1">¿Tienes un proyecto?</h3>
-                        <p data-i18n="contact_subtitle2">¿Quieres trabajar conmigo?</p>
-                        
-                        <div class="contact-details">
-                            <a href="mailto:contacto@forzinova.com" id="contact-email" class="contact-link">📧 <span>contacto@forzinova.com</span></a>
-                            <a href="https://wa.me/34673496304" id="contact-phone" class="contact-link">📱 <span>+34 673496304</span></a>
-                            <a href="https://www.google.com/maps/search/?api=1&query=Sol,%20Madrid" id="contact-location" class="contact-link" target="_blank">📍 <span>Sol, Madrid</span></a>
-                            <a href="https://www.linkedin.com/in/ozaingiannelli/" id="contact-linkedin" class="contact-link" target="_blank">🔗 <span>LinkedIn</span></a>
-                            <a href="#" id="contact-github" class="contact-link" target="_blank">💻 <span>GitHub</span></a>
-                        </div>
-                    </div>
-                    <div class="contact-form-side">
-                        <form id="contact-form">
-                            <div class="form-group">
-                                <input type="text" id="name" placeholder="Nombre" data-i18n-placeholder="form_name_placeholder" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" placeholder="Email" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea id="message" rows="4" placeholder="Mensaje" data-i18n-placeholder="form_message_placeholder" required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary magnetic" data-i18n="btn_contact">CONTACTAR</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span id="footer-name">Ozain Giannelli</span>
-                    <span class="footer-divider">|</span>
-                    <span id="footer-title">DIGITAL CREATIVE / TECHNOLOGY PROFESSIONAL</span>
-                </div>
-                <div class="footer-copyright">
-                    &copy; 2026 <span id="copyright-name">Ozain Giannelli</span>. <span data-i18n="footer_rights">Todos los derechos reservados.</span>
-                </div>
-                <button id="back-to-top" class="btn-text magnetic"><span data-i18n="btn_back_to_top">↑ VOLVER ARRIBA</span></button>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Modals Overlay -->
-    <div id="modal-overlay" class="modal-overlay"></div>
-    
-    <!-- Generic Modal Container (used for Portfolio, Certs, Projects) -->
-    <div id="dynamic-modal" class="modal glass-modal">
-        <button class="modal-close" id="modal-close">×</button>
-        <div class="modal-content-container" id="modal-content">
-            <!-- Inyectado via JS -->
-        </div>
+  <!-- Trayectoria: el elemento interactivo -->
+  <section class="trayectoria" id="trayectoria" aria-labelledby="tTray">
+    <div class="sec-cab"><p class="num">01</p><h2 id="tTray" data-t="tTray">27 años, celda a celda.</h2><p class="sec-sub" data-t="subTray">Arrastra la línea del tiempo: cada año enciende una celda, y lo aprendido se queda.</p></div>
+    <div class="maquina">
+      <div class="anio-grande" aria-live="polite"><span id="anioN">1999</span><small id="anioLugar">Caracas, Venezuela</small></div>
+      <div class="roles" id="roles"></div>
+      <div class="capas"><p class="capas-tit" data-t="capas">Capacidades acumuladas</p><ul id="capas"></ul></div>
+      <div class="panal-anios" id="panalAnios" aria-hidden="true"></div>
+      <div class="control">
+        <button class="reproducir" id="reproducir" type="button" aria-label="Reproducir la trayectoria"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M8 5v14l11-7z" fill="currentColor"/><path class="ico-pausa" d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
+        <input type="range" id="anio" min="1999" max="2026" step="1" value="1999" aria-label="Año de la trayectoria">
+        <div class="marcas" aria-hidden="true"><span>1999</span><span>2006</span><span>2011</span><span>2017</span><span>2022</span><span>2026</span></div>
+      </div>
     </div>
+    <details class="todos"><summary data-t="todos">Ver los 22 puestos, uno a uno</summary><ol class="lista-exp" id="listaExp"></ol></details>
+  </section>
 
-    <!-- Scripts -->
-    <!-- Libraries: GSAP, Three.js, Mermaid -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
-    <script>
-        window.addEventListener('DOMContentLoaded', () => {
-            if (window.mermaid) {
-                mermaid.initialize({ startOnLoad: false, theme: 'dark' });
-            }
-        });
-    </script>
-    
-    <!-- Custom Scripts -->
-    <script src="js/language.js?v=6"></script>
-    <script src="js/theme.js?v=3"></script>
-    <script src="js/particles.js?v=3"></script>
-    <script src="js/three-scene.js?v=3"></script>
-    <script src="js/navigation.js?v=3"></script>
-    <script src="js/animations.js?v=3"></script>
-    <script src="js/modal.js?v=5"></script>
-    <script src="js/app.js?v=14"></script>
-    
+  <!-- Casos -->
+  <section class="casos" id="casos" aria-labelledby="tCasos">
+    <div class="sec-cab"><p class="num">02</p><h2 id="tCasos" data-t="tCasos">Casos que caben en una cifra.</h2><p class="sec-sub" data-t="subCasos">Proyectos reales, contados por su escala. Ábrelos para ver el reto, la solución y la tecnología.</p></div>
+    <ul class="casos-grid" id="casosGrid"></ul>
+  </section>
+
+  <!-- Sobre mí -->
+  <section class="sobre" id="sobre" aria-labelledby="tSobre">
+    <div class="sec-cab"><p class="num">03</p><h2 id="tSobre" data-t="tSobre">Cómo trabajo.</h2></div>
+    <blockquote class="filosofia" data-t="filosofia">Cuestionar paradigmas, innovar sin pausa y aplicar tecnología de vanguardia para cambiar cómo operan las personas y las organizaciones.</blockquote>
+    <div class="sobre-txt" id="sobreTxt"></div>
+    <ul class="habilidades" id="habilidades"></ul>
+  </section>
+
+  <!-- Clientes -->
+  <section class="clientes" id="clientes" aria-labelledby="tClientes">
+    <div class="sec-cab"><p class="num">04</p><h2 id="tClientes"><span id="nClientes">78</span> <span data-t="tClientes">clientes en un panal.</span></h2><p class="sec-sub" data-t="subClientes">Empresas, hospitales, colegios, comercios y administraciones. Elige un sector para encenderlo.</p></div>
+    <div class="sectores" id="sectores" role="group" data-t-aria="sectores"></div>
+    <div class="panal-clientes" id="panalClientes"></div>
+    <p class="cliente-info" id="clienteInfo" aria-live="polite"></p>
+  </section>
+
+  <!-- Formación -->
+  <section class="formacion" id="formacion" aria-labelledby="tForm">
+    <div class="sec-cab"><p class="num">05</p><h2 id="tForm"><span data-t="tForm1">Nunca he dejado de estudiar:</span> <em><span id="nCert">209</span> <span data-t="tForm2">certificados.</span></em></h2></div>
+    <div class="form-cols">
+      <div><h3 data-t="titulos">Títulos y estudios</h3><ol class="estudios" id="estudios"></ol></div>
+      <div>
+        <h3 data-t="certs">Cursos y certificados</h3>
+        <div class="instituciones" id="instituciones" role="group"></div>
+        <label class="buscar"><span class="vh" data-t="buscar">Buscar un certificado</span><input type="search" id="buscarCert" data-t-ph="buscarPh" placeholder="Buscar: Cisco, Python, ciberseguridad…"></label>
+        <ul class="certs" id="certs"></ul>
+        <button class="btn hueco mas" id="masCerts" type="button" data-t="mas">Ver más</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contacto" id="contacto" aria-labelledby="tCont">
+    <div class="contacto-in">
+      <h2 id="tCont" data-t="tCont">¿Construimos algo que aguante?</h2>
+      <p data-t="subCont">Escríbeme con tu idea: arquitectura, ciberseguridad, infraestructura o un producto desde cero.</p>
+      <div class="acciones"><a class="btn" href="mailto:contacto@forzinova.com">contacto@forzinova.com</a><a class="btn hueco" href="https://www.linkedin.com/in/ozaingiannelli/" rel="noopener" target="_blank">LinkedIn</a><a class="btn hueco" href="assets/documents/CV.pdf" download data-t="cv">Descargar CV</a></div>
+      <p class="donde"><span data-t="donde">Madrid, España</span> · <a href="https://forzinova.com/">forzinova.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie"><p>© <span id="anioPie">2026</span> Ozain Giannelli · <span data-t="pie">Parte de</span> <a href="https://forzinova.com/">Forzinova</a></p></footer>
+
+<dialog class="caso-dlg" id="casoDlg" aria-labelledby="casoTit">
+  <button class="cerrar" type="button" id="casoCerrar" data-t="cerrar">Cerrar</button>
+  <div id="casoCuerpo"></div>
+</dialog>
+
+<script src="js/perfil.js?v=1"></script>
 </body>
 </html>

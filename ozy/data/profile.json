@@ -8,28 +8,108 @@
   "phone": "+34 673496304",
   "linkedin": "https://www.linkedin.com/in/ozaingiannelli/",
   "github": "#",
-  "aboutText": "Soy un profesional de tecnología con más de 27 años de trayectoria, especializado en innovación, transformación digital, ciberseguridad y optimización de procesos. Mi enfoque combina una visión estratégica de alto nivel con precisión técnica y creatividad, lo que me permite implementar soluciones estratégicas ante problemas de alto impacto, transformando desafíos complejos en entornos tecnológicos eficientes y resilientes.\n\nHe liderado y participado en proyectos de seguridad de Estado, incluyendo entornos policiales y militares, así como en la implementación de decenas de infraestructuras de seguridad crítica para empresarios y organizaciones que requieren soluciones personalizadas y adaptadas a distintos niveles de riesgo. Estas experiencias han consolidado mi capacidad para gestionar entornos de alta exigencia, donde la integridad y la estrategia son determinantes.\n\nMás allá de la ejecución técnica, mi perfil se distingue por una firme vocación de liderazgo y compromiso social; desde el 2022, colaboré como instructor voluntario de Ciberseguridad, contribuyendo a la formación en defensa digital y a la concienciación tecnológica.\n\nComplemento esta visión técnica con un enfoque orientado al diseño de interfaces futuristas y experiencias digitales interactivas, donde integro funcionalidad, seguridad y una estética premium.\n\nMi filosofía profesional es clara: cuestionar paradigmas, innovar constantemente y aplicar tecnología de vanguardia para transformar profundamente la forma en que las personas y las organizaciones operan.",
-  "aboutText_en": "I am a technology professional with over 27 years of experience, specialized in innovation, digital transformation, cybersecurity, and process optimization. My approach combines a high-level strategic vision with technical precision and creativity, allowing me to implement strategic solutions for high-impact problems, turning complex challenges into efficient and resilient technology environments.\n\nI have led and participated in State security projects, including police and military environments, as well as the deployment of dozens of critical security infrastructures for business owners and organizations that require customized solutions adapted to different risk levels. These experiences have strengthened my ability to manage high-demand environments, where integrity and strategy are decisive.\n\nBeyond technical execution, my profile stands out for a strong sense of leadership and social commitment; since 2022, I have volunteered as a Cybersecurity instructor, contributing to digital defense training and technology awareness.\n\nI complement this technical vision with a focus on designing futuristic interfaces and interactive digital experiences, where I bring together functionality, security, and a premium aesthetic.\n\nMy professional philosophy is clear: question paradigms, innovate constantly, and apply cutting-edge technology to profoundly transform the way people and organizations operate.",
+  "aboutText": "Soy un profesional de tecnología con más de 27 años de trayectoria, especializado en innovación, transformación digital, ciberseguridad y optimización de procesos. Mi enfoque combina una visión estratégica de alto nivel con precisión técnica y creatividad, lo que me permite implementar soluciones estratégicas ante problemas de alto impacto, transformando desafíos complejos en entornos tecnológicos eficientes y resilientes.\n\nHe liderado y participado en proyectos de infraestructura crítica y seguridad pública, así como en la implementación de decenas de infraestructuras de seguridad crítica para empresarios y organizaciones que requieren soluciones personalizadas y adaptadas a distintos niveles de riesgo. Estas experiencias han consolidado mi capacidad para gestionar entornos de alta exigencia, donde la integridad y la estrategia son determinantes.\n\nMás allá de la ejecución técnica, mi perfil se distingue por una firme vocación de liderazgo y compromiso social; desde el 2022, colaboré como instructor voluntario de Ciberseguridad, contribuyendo a la formación en defensa digital y a la concienciación tecnológica.\n\nComplemento esta visión técnica con un enfoque orientado al diseño de interfaces futuristas y experiencias digitales interactivas, donde integro funcionalidad, seguridad y una estética premium.\n\nMi filosofía profesional es clara: cuestionar paradigmas, innovar constantemente y aplicar tecnología de vanguardia para transformar profundamente la forma en que las personas y las organizaciones operan.",
+  "aboutText_en": "I am a technology professional with over 27 years of experience, specialized in innovation, digital transformation, cybersecurity, and process optimization. My approach combines a high-level strategic vision with technical precision and creativity, allowing me to implement strategic solutions for high-impact problems, turning complex challenges into efficient and resilient technology environments.\n\nI have led and participated in critical-infrastructure and public-safety projects, as well as the deployment of dozens of critical security infrastructures for business owners and organizations that require customized solutions adapted to different risk levels. These experiences have strengthened my ability to manage high-demand environments, where integrity and strategy are decisive.\n\nBeyond technical execution, my profile stands out for a strong sense of leadership and social commitment; since 2022, I have volunteered as a Cybersecurity instructor, contributing to digital defense training and technology awareness.\n\nI complement this technical vision with a focus on designing futuristic interfaces and interactive digital experiences, where I bring together functionality, security, and a premium aesthetic.\n\nMy professional philosophy is clear: question paradigms, innovate constantly, and apply cutting-edge technology to profoundly transform the way people and organizations operate.",
   "skills": [
-    { "name": "Ciberseguridad Ofensiva y Defensiva", "name_en": "Offensive & Defensive Cybersecurity", "level": 90 },
-    { "name": "Gestión y Gobierno de la Seguridad de la Información", "name_en": "Information Security Governance & Management", "level": 88 },
-    { "name": "CCTV y Seguridad Electrónica", "name_en": "CCTV & Electronic Security", "level": 95 },
-    { "name": "Infraestructura de Redes", "name_en": "Network Infrastructure", "level": 90 },
-    { "name": "Administración de Servidores", "name_en": "Server Administration", "level": 85 },
-    { "name": "Administración de Bases de Datos", "name_en": "Database Administration", "level": 82 },
-    { "name": "Cloud Infrastructure & DevSecOps", "name_en": "Cloud Infrastructure & DevSecOps", "level": 78 },
-    { "name": "Desarrollo Web Full-Stack", "name_en": "Full-Stack Web Development", "level": 85 },
-    { "name": "JavaScript ES6+", "name_en": "JavaScript ES6+", "level": 90 },
-    { "name": "Blockchain y Criptoactivos", "name_en": "Blockchain & Crypto Assets", "level": 85 },
-    { "name": "Videovigilancia e Inteligencia Aplicada (IA)", "name_en": "AI-Powered Video Surveillance & Intelligence", "level": 88 },
-    { "name": "Dirección y Estrategia Tecnológica (IT Management)", "name_en": "Technology Direction & IT Strategy", "level": 92 },
-    { "name": "Consultoría Tecnológica", "name_en": "Technology Consulting", "level": 90 },
-    { "name": "Gestión de Proyectos de Infraestructura Crítica", "name_en": "Critical Infrastructure Project Management", "level": 88 },
-    { "name": "Formación y Docencia Técnica", "name_en": "Technical Training & Instruction", "level": 85 },
-    { "name": "Atención al Cliente y Soporte Técnico", "name_en": "Customer Service & Technical Support", "level": 90 },
-    { "name": "UI/UX Design", "name_en": "UI/UX Design", "level": 85 },
-    { "name": "Diseño Gráfico y Maquetación", "name_en": "Graphic Design & Layout", "level": 75 },
-    { "name": "Gestión de Crisis y Entornos de Alta Exigencia", "name_en": "Crisis Management & High-Demand Environments", "level": 90 },
-    { "name": "Inglés Técnico (IT) - Bilingüe ES/EN", "name_en": "Technical English (IT) - Bilingual ES/EN", "level": 80 }
+    {
+      "name": "Ciberseguridad Ofensiva y Defensiva",
+      "name_en": "Offensive & Defensive Cybersecurity",
+      "level": 90
+    },
+    {
+      "name": "Gestión y Gobierno de la Seguridad de la Información",
+      "name_en": "Information Security Governance & Management",
+      "level": 88
+    },
+    {
+      "name": "CCTV y Seguridad Electrónica",
+      "name_en": "CCTV & Electronic Security",
+      "level": 95
+    },
+    {
+      "name": "Infraestructura de Redes",
+      "name_en": "Network Infrastructure",
+      "level": 90
+    },
+    {
+      "name": "Administración de Servidores",
+      "name_en": "Server Administration",
+      "level": 85
+    },
+    {
+      "name": "Administración de Bases de Datos",
+      "name_en": "Database Administration",
+      "level": 82
+    },
+    {
+      "name": "Cloud Infrastructure & DevSecOps",
+      "name_en": "Cloud Infrastructure & DevSecOps",
+      "level": 78
+    },
+    {
+      "name": "Desarrollo Web Full-Stack",
+      "name_en": "Full-Stack Web Development",
+      "level": 85
+    },
+    {
+      "name": "JavaScript ES6+",
+      "name_en": "JavaScript ES6+",
+      "level": 90
+    },
+    {
+      "name": "Blockchain y Criptoactivos",
+      "name_en": "Blockchain & Crypto Assets",
+      "level": 85
+    },
+    {
+      "name": "Videovigilancia con IA",
+      "name_en": "AI-assisted Video Surveillance",
+      "level": 88
+    },
+    {
+      "name": "Dirección y Estrategia Tecnológica (IT Management)",
+      "name_en": "Technology Direction & IT Strategy",
+      "level": 92
+    },
+    {
+      "name": "Consultoría Tecnológica",
+      "name_en": "Technology Consulting",
+      "level": 90
+    },
+    {
+      "name": "Gestión de Proyectos de Infraestructura Crítica",
+      "name_en": "Critical Infrastructure Project Management",
+      "level": 88
+    },
+    {
+      "name": "Formación y Docencia Técnica",
+      "name_en": "Technical Training & Instruction",
+      "level": 85
+    },
+    {
+      "name": "Atención al Cliente y Soporte Técnico",
+      "name_en": "Customer Service & Technical Support",
+      "level": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "name_en": "UI/UX Design",
+      "level": 85
+    },
+    {
+      "name": "Diseño Gráfico y Maquetación",
+      "name_en": "Graphic Design & Layout",
+      "level": 75
+    },
+    {
+      "name": "Gestión de Crisis y Entornos de Alta Exigencia",
+      "name_en": "Crisis Management & High-Demand Environments",
+      "level": 90
+    },
+    {
+      "name": "Inglés Técnico (IT) - Bilingüe ES/EN",
+      "name_en": "Technical English (IT) - Bilingual ES/EN",
+      "level": 80
+    }
   ]
 }

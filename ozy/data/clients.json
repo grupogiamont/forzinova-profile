@@ -50,31 +50,19 @@
   },
   {
     "id": "client-4",
-    "name": "División de Inteligencia Estratégica (DIE) de la CPNB",
-    "description": "Soporte técnico de infraestructura de comunicaciones, análisis en salas de investigaciones y asistencia en operaciones de la Central de Inteligencia.",
-    "links": [
-      {
-        "text": "Instagram",
-        "url": "https://www.instagram.com/die_cpnb/",
-        "icon": "📸"
-      }
-    ],
+    "name": "Cuerpo de Policía Nacional (Venezuela)",
+    "description": "Soporte técnico de infraestructura de comunicaciones y videovigilancia.",
+    "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technical support for communications infrastructure, analysis in investigation rooms, and assistance with Central Intelligence operations."
+    "description_en": "Technical support for communications and CCTV infrastructure."
   },
   {
     "id": "client-5",
-    "name": "Policía Nacional Bolivariana (PNB)",
-    "description": "Capacitación tecnológica, defensa digital, y sistemas de monitoreo masivo en CCTV para fuerzas especiales y agentes policiales.",
-    "links": [
-      {
-        "text": "Instagram",
-        "url": "https://www.instagram.com/pnbvzla/",
-        "icon": "📸"
-      }
-    ],
+    "name": "Formación de cuerpos de seguridad pública",
+    "description": "Formación tecnológica y en defensa digital.",
+    "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology training, digital defense, and mass CCTV monitoring systems for special forces and police officers."
+    "description_en": "Technology and digital-defence training."
   },
   {
     "id": "client-7",

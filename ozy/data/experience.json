@@ -73,13 +73,13 @@
     "id": "exp-5",
     "year": "Ene 2023 – Dic 2024",
     "year_en": "Jan 2023 – Dec 2024",
-    "title": "Consultoría tecnológica Adhoc",
-    "title_en": "Ad-hoc Technology Consulting",
-    "company": "Centro de Formación de Fuerzas Especiales Policiales el Junquito",
+    "title": "Consultoría tecnológica",
+    "title_en": "Technology Consulting",
+    "company": "Centro de formación de cuerpos de seguridad pública",
     "location": "Presencial",
     "location_en": "On-site",
-    "description": "Generación del sistema informático de monitoreo masivo en sistemas de CCTV mediante el cruce de bases de datos gubernamentales.",
-    "description_en": "Development of a mass CCTV monitoring information system through the cross-referencing of government databases.",
+    "description": "Diseño de una plataforma informática centralizada de videovigilancia (CCTV) para un centro de formación de seguridad pública.",
+    "description_en": "Design of a centralised CCTV management platform for a public-safety training centre.",
     "responsibilities": [],
     "technologies": [
       "CCTV",
@@ -94,33 +94,30 @@
     "year_en": "Jan 2022 – Dec 2024",
     "title": "Consultor y soporte técnico",
     "title_en": "Consultant and Technical Support",
-    "company": "División de Inteligencia Estratégica (DIE) de la CPNB",
+    "company": "Cuerpo de Policía Nacional (Venezuela)",
     "location": "Presencial",
     "location_en": "On-site",
-    "description": "Analista en Salas de Análisis e Investigaciones internas. Soporte técnico de infraestructura de comunicaciones y vigilancia. Asistente del Jefe de Educación Nacional. Encargado técnico de la base de Central de Inteligencia. Comisión de Servicio en apoyo tecnológico al CEFOES.",
-    "description_en": "Analyst in internal Analysis and Investigation Rooms. Technical support for communications and surveillance infrastructure. Assistant to the Head of National Education. Technical officer for the Central Intelligence base. Service commission providing technology support to CEFOES.",
+    "description": "Soporte técnico de la infraestructura de comunicaciones y videovigilancia, y apoyo tecnológico a la formación del personal.",
+    "description_en": "Technical support for communications and CCTV infrastructure, and technology support for staff training.",
     "responsibilities": [],
     "technologies": [
-      "Análisis",
       "Soporte Técnico",
-      "Vigilancia",
-      "Comunicaciones"
+      "Comunicaciones",
+      "CCTV",
+      "Formación"
     ],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "links": [
-      { "text": "Instagram", "url": "https://www.instagram.com/die_cpnb/" }
-    ]
+    "image": "assets/images/experiencia-laboral.jpg"
   },
   {
     "id": "exp-7",
     "year": "Nov 2022 - Jul 2024",
     "title": "Instructor de Capacitación en Tecnologías aplicadas a la Seguridad",
     "title_en": "Training Instructor in Security-Applied Technologies",
-    "company": "Gobierno Central · Funcionario",
+    "company": "Administración pública · Funcionario",
     "location": "Caracas, Distrito Federal, Venezuela",
     "location_en": "Caracas, Federal District, Venezuela",
-    "description": "Capacitación en áreas tecnológicas, defensa digital y consciencia digital a los Aspirantes para Agentes policiales de la división de Inteligencia Estratégica.",
-    "description_en": "Training in technology, digital defense, and digital awareness for police officer candidates in the Strategic Intelligence division.",
+    "description": "Formación en tecnología, defensa digital y concienciación digital para aspirantes a agentes de seguridad pública.",
+    "description_en": "Training in technology, digital defence and digital awareness for public-safety officer candidates.",
     "responsibilities": [],
     "technologies": [
       "Defensa Digital",
