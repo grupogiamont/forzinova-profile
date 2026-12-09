@@ -125,6 +125,7 @@ html[data-tema="claro"] .rol { background: rgba(255, 255, 255, .7); }
 .rol .rol-anio { float: right; margin-left: 10px; font-family: var(--display); font-size: 13px; font-weight: 600; color: var(--oro-txt); }
 .rol.nuevo { box-shadow: inset 0 0 0 1px rgba(232, 196, 74, .55), 0 0 24px rgba(232, 196, 74, .14); }
 .roles-vacio { color: var(--tinta-2); }
+.roles-mas { font-size: 16px; color: var(--tinta-2); padding: 2px 6px; }
 @keyframes entra { from { opacity: 0; transform: translateY(10px); } }
 .capas { grid-area: capas; }
 .capas-tit { font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2); }
@@ -215,6 +216,7 @@ html[data-tema="claro"] .caso-dlg::backdrop { background: rgba(60, 45, 10, .25);
 html[data-tema="claro"] .panal-clientes button::before { background: color-mix(in srgb, var(--c) 30%, #fffaf0); }
 html[data-tema="claro"] .panal-clientes button span { color: color-mix(in srgb, var(--c) 45%, #1a1405); }
 .panal-clientes.filtrando button.luz { transform: scale(1.06); filter: drop-shadow(0 0 12px var(--c)); }
+.desglose { margin-top: 18px; font-family: var(--display); font-weight: 600; font-size: clamp(17px, 1.5vw, 21px); color: var(--oro-txt); }
 .cliente-info { min-height: 3.2em; margin-top: 18px; text-align: center; font-size: 19px; color: var(--tinta-2); }
 .cliente-info b { color: var(--tinta); font-family: var(--display); }
 

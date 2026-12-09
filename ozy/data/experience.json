@@ -127,6 +127,23 @@
     "image": "assets/images/experiencia-laboral.jpg"
   },
   {
+    "id": "exp-zz",
+    "year": "2022 – 2024",
+    "year_en": "2022 – 2024",
+    "title": "Cliente corporativo · servicios tecnológicos",
+    "title_en": "Corporate client · technology services",
+    "company": "Grupo ZZ",
+    "location": "Venezuela",
+    "location_en": "Venezuela",
+    "description": "Comercializadora de envases industriales. Servicios tecnológicos como cliente corporativo.",
+    "description_en": "Industrial packaging distributor. Technology services as a corporate client.",
+    "responsibilities": [],
+    "technologies": [
+      "Servicios tecnológicos"
+    ],
+    "image": "assets/images/experiencia-laboral.jpg"
+  },
+  {
     "id": "exp-8",
     "year": "Ene 2021 – Jul 2025",
     "year_en": "Jan 2021 – Jul 2025",

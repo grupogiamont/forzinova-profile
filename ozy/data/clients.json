@@ -17,82 +17,8 @@
       }
     ],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Graphic design, layout, and commercial typesetting work."
-  },
-  {
-    "id": "client-2",
-    "name": "PrintON",
-    "description": "Distribución de soluciones de impresión, consumibles, en la línea Tóner, Tintas, cintas y papelería.",
-    "links": [
-      {
-        "text": "Instagram",
-        "url": "https://www.instagram.com/printon_oficial/",
-        "icon": "📸"
-      }
-    ],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Distribution of printing solutions and consumables, including toner, ink, ribbons, and stationery."
-  },
-  {
-    "id": "client-3",
-    "name": "Consultora FORZINOVA CA",
-    "description": "Consultoría especializada. Dirección de tecnología y mercado corporativo desde la implementación tecnológica hasta la gerencia estratégica corporativa.",
-    "links": [
-      {
-        "text": "Sitio Web",
-        "url": "http://forzinova.com",
-        "icon": "🔗",
-        "text_en": "Website"
-      }
-    ],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Specialized consulting. Technology and corporate market direction, from technology implementation to strategic corporate management."
-  },
-  {
-    "id": "client-4",
-    "name": "Cuerpo de Policía Nacional (Venezuela)",
-    "description": "Soporte técnico de infraestructura de comunicaciones y videovigilancia.",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technical support for communications and CCTV infrastructure."
-  },
-  {
-    "id": "client-5",
-    "name": "Formación de cuerpos de seguridad pública",
-    "description": "Formación tecnológica y en defensa digital.",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology and digital-defence training."
-  },
-  {
-    "id": "client-7",
-    "name": "Scan2Tips",
-    "description": "Desarrollo de aplicaciones Fintech para pagos digitales y construcción de infraestructura cloud end-to-end.",
-    "links": [
-      {
-        "text": "Sitio Web",
-        "url": "https://scan2tips.com",
-        "icon": "🔗",
-        "text_en": "Website"
-      }
-    ],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Development of Fintech applications for digital payments and end-to-end cloud infrastructure build-out."
-  },
-  {
-    "id": "client-9",
-    "name": "Print3D Startup",
-    "description": "Desarrollo de plataforma E-commerce (Digital Commerce Platform) para comercialización de productos digitales.",
-    "links": [
-      {
-        "text": "Sitio Web",
-        "url": "https://print3d.easylink.ink/",
-        "icon": "🔗",
-        "text_en": "Website"
-      }
-    ],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Development of an e-commerce platform (Digital Commerce Platform) for marketing digital products."
+    "description_en": "Graphic design, layout, and commercial typesetting work.",
+    "tipo": "empresa"
   },
   {
     "id": "client-10",
@@ -107,7 +33,8 @@
       }
     ],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Credit card provider."
+    "description_en": "Credit card provider.",
+    "tipo": "empresa"
   },
   {
     "id": "client-11",
@@ -122,7 +49,8 @@
       }
     ],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-12",
@@ -137,7 +65,8 @@
       }
     ],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Leading ceramics company."
+    "description_en": "Leading ceramics company.",
+    "tipo": "empresa"
   },
   {
     "id": "client-13",
@@ -145,7 +74,8 @@
     "description": "Ubicación: Edo. Aragua - Venezuela | Outsourcing tecnologico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Aragua - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Aragua - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-14",
@@ -153,7 +83,8 @@
     "description": "Ubicación: Edo. Aragua - Venezuela | Outsourcing tecnologico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Aragua - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Aragua - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-15",
@@ -161,7 +92,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-16",
@@ -169,7 +101,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-17",
@@ -177,7 +110,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-18",
@@ -185,7 +119,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-19",
@@ -193,7 +128,8 @@
     "description": "Ubicación: Dtto. Capital - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement"
+    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-20",
@@ -201,7 +137,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-21",
@@ -209,7 +146,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-22",
@@ -217,7 +155,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-23",
@@ -225,15 +164,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
-  },
-  {
-    "id": "client-24",
-    "name": "Tipografia Chacao, C.A",
-    "description": "Ubicación: Dtto. Capital - Venezuela | Proveeduria tecnologica",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-25",
@@ -241,7 +173,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-26",
@@ -249,7 +182,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-27",
@@ -257,7 +191,8 @@
     "description": "Ubicación: Dtto. Capital - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement"
+    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-28",
@@ -265,7 +200,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-29",
@@ -273,7 +209,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-30",
@@ -281,7 +218,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-31",
@@ -289,7 +227,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-32",
@@ -297,7 +236,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-33",
@@ -305,7 +245,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-34",
@@ -313,7 +254,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-35",
@@ -321,7 +263,8 @@
     "description": "Ubicación: Edo. Vargas - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Vargas - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Vargas - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-36",
@@ -329,7 +272,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-37",
@@ -337,7 +281,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-38",
@@ -345,7 +290,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-39",
@@ -353,7 +299,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-40",
@@ -361,7 +308,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-41",
@@ -369,7 +317,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-42",
@@ -377,7 +326,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-43",
@@ -385,15 +335,8 @@
     "description": "Ubicación: Dtto. Capital - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement"
-  },
-  {
-    "id": "client-44",
-    "name": "United Global",
-    "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-45",
@@ -401,7 +344,8 @@
     "description": "Ubicación: Dtto. Capital - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement"
+    "description_en": "Location: Dtto. Capital - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-46",
@@ -409,7 +353,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-47",
@@ -417,7 +362,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-48",
@@ -425,7 +371,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-49",
@@ -433,7 +380,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Outsourcing tecnológico",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology outsourcing",
+    "tipo": "empresa"
   },
   {
     "id": "client-50",
@@ -441,7 +389,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-51",
@@ -449,7 +398,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "salud"
   },
   {
     "id": "client-52",
@@ -457,7 +407,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "salud"
   },
   {
     "id": "client-53",
@@ -465,7 +416,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "salud"
   },
   {
     "id": "client-54",
@@ -473,7 +425,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-55",
@@ -481,7 +434,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-56",
@@ -489,7 +443,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-57",
@@ -497,7 +452,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-58",
@@ -505,7 +461,8 @@
     "description": "Ubicación: Dtto. Capital. - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital. - Venezuela | Technology procurement"
+    "description_en": "Location: Dtto. Capital. - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-59",
@@ -513,15 +470,17 @@
     "description": "Ubicación: Dtto. Capital. - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Dtto. Capital. - Venezuela | Technology procurement"
+    "description_en": "Location: Dtto. Capital. - Venezuela | Technology procurement",
+    "tipo": "empresa"
   },
   {
     "id": "client-60",
     "name": "Alcaldía del Municipio Los Salias",
-    "description": "Ubicación: No especificado - Venezuela",
+    "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Not specified - Venezuela"
+    "description_en": "Technology procurement",
+    "tipo": "publico"
   },
   {
     "id": "client-61",
@@ -529,7 +488,8 @@
     "description": "Ubicación: Edo. Miranda - Venezuela | Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement"
+    "description_en": "Location: Edo. Miranda - Venezuela | Technology procurement",
+    "tipo": "publico"
   },
   {
     "id": "client-62",
@@ -544,15 +504,17 @@
       }
     ],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: Not specified - Venezuela"
+    "description_en": "Location: Not specified - Venezuela",
+    "tipo": "empresa"
   },
   {
     "id": "client-63",
     "name": "Grupo ZZ",
-    "description": "Ubicación: CA - Venezuela | CA (Comercializadora de envases industriales)",
+    "description": "Cliente corporativo (2022 – 2024) · Comercializadora de envases industriales",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: CA - Venezuela | CA (industrial packaging distributor)"
+    "description_en": "Corporate client (2022 – 2024) · Industrial packaging distributor",
+    "tipo": "empresa"
   },
   {
     "id": "client-64",
@@ -560,7 +522,8 @@
     "description": "Ubicación: SA - Venezuela | Empresa líder en impresión litografica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Location: SA - Venezuela | Leading lithographic printing company"
+    "description_en": "Location: SA - Venezuela | Leading lithographic printing company",
+    "tipo": "empresa"
   },
   {
     "id": "client-65",
@@ -568,7 +531,8 @@
     "description": "Formación y capacitación de oficiales",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Training and education for officers"
+    "description_en": "Training and education for officers",
+    "tipo": "publico"
   },
   {
     "id": "client-66",
@@ -576,7 +540,8 @@
     "description": "Formación y altos estudios estratégicos",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Training and advanced strategic studies"
+    "description_en": "Training and advanced strategic studies",
+    "tipo": "publico"
   },
   {
     "id": "client-67",
@@ -584,7 +549,8 @@
     "description": "Soluciones tecnológicas e infraestructura de red",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology solutions and network infrastructure"
+    "description_en": "Technology solutions and network infrastructure",
+    "tipo": "publico"
   },
   {
     "id": "client-68",
@@ -592,7 +558,8 @@
     "description": "Provisión y equipamiento de herramientas informáticas",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Provision and equipping of IT tools"
+    "description_en": "Provision and equipping of IT tools",
+    "tipo": "publico"
   },
   {
     "id": "client-69",
@@ -600,7 +567,8 @@
     "description": "Proyecto de servidores de Análisis geofísicos sector el Tigre",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Geophysical analysis server project, El Tigre sector"
+    "description_en": "Geophysical analysis server project, El Tigre sector",
+    "tipo": "publico"
   },
   {
     "id": "client-70",
@@ -608,7 +576,8 @@
     "description": "Proyecto de Sala Situacional de Seguridad Electronica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Electronic Security Situation Room project"
+    "description_en": "Electronic Security Situation Room project",
+    "tipo": "empresa"
   },
   {
     "id": "client-71",
@@ -616,7 +585,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-72",
@@ -624,7 +594,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-73",
@@ -632,23 +603,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
-  },
-  {
-    "id": "client-74",
-    "name": "Unidad educativa Dr. José María Vargas",
-    "description": "Proveeduria tecnologica",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
-  },
-  {
-    "id": "client-75",
-    "name": "Unidad Educativa Mater Dei. Edo. Miranda",
-    "description": "Proveeduria tecnologica",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-76",
@@ -656,7 +612,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "educacion"
   },
   {
     "id": "client-77",
@@ -664,7 +621,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "salud"
   },
   {
     "id": "client-78",
@@ -672,7 +630,8 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "salud"
   },
   {
     "id": "client-79",
@@ -680,14 +639,7 @@
     "description": "Proveeduria tecnologica",
     "links": [],
     "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
-  },
-  {
-    "id": "client-80",
-    "name": "Alcaldía del Municipio Los Salias. Edo. Miranda",
-    "description": "Proveeduria tecnologica",
-    "links": [],
-    "image": "assets/images/experiencia-laboral.jpg",
-    "description_en": "Technology procurement"
+    "description_en": "Technology procurement",
+    "tipo": "salud"
   }
 ]

@@ -21,13 +21,14 @@ const T = {
   verTray: ['Recorrer mi trayectoria', 'Walk through my journey'], cv: ['Descargar CV', 'Download CV'],
   tTray: ['27 años, celda a celda.', '27 years, cell by cell.'],
   subTray: ['Arrastra la línea del tiempo: cada año enciende una celda, y lo aprendido se queda.', 'Drag the timeline: every year lights a cell, and what was learned stays.'],
-  capas: ['Capacidades acumuladas', 'Skills gathered'], todos: ['Ver los 22 puestos, uno a uno', 'See all 22 roles, one by one'],
+  capas: ['Capacidades acumuladas', 'Skills gathered'], todos: ['Ver los {n} puestos, uno a uno', 'See all {n} roles, one by one'],
   tCasos: ['Casos que caben en una cifra.', 'Cases that fit in one number.'],
   subCasos: ['Proyectos reales, contados por su escala. Ábrelos para ver el reto, la solución y la tecnología.', 'Real projects, told by their scale. Open them to see the challenge, the solution and the technology.'],
   tSobre: ['Cómo trabajo.', 'How I work.'],
   filosofia: ['Cuestionar paradigmas, innovar sin pausa y aplicar tecnología de vanguardia para cambiar cómo operan las personas y las organizaciones.', 'Question paradigms, innovate constantly and apply cutting-edge technology to change how people and organisations operate.'],
   tClientes: ['clientes en un panal.', 'clients in one hive.'],
-  subClientes: ['Empresas, hospitales, colegios, comercios y administraciones. Elige un sector para encenderlo.', 'Companies, hospitals, schools, shops and public bodies. Pick a sector to light it up.'],
+  filtrarTipo: ['Filtrar por tipo de cliente', 'Filter by client type'],
+  subClientes: ['Organizaciones para las que he trabajado como proveedor o consultor. Elige un tipo para encenderlo.', 'Organisations I have worked for as a supplier or consultant. Pick a type to light it up.'],
   tForm1: ['Nunca he dejado de estudiar:', 'I never stopped learning:'], tForm2: ['certificados.', 'certificates.'],
   titulos: ['Títulos y estudios', 'Degrees and studies'], certs: ['Cursos y certificados', 'Courses and certificates'],
   buscar: ['Buscar un certificado', 'Search a certificate'], buscarPh: ['Buscar: Cisco, Python, ciberseguridad…', 'Search: Cisco, Python, cybersecurity…'],
@@ -39,6 +40,7 @@ const T = {
   ver: ['Ver el caso', 'Open the case'], reto: ['El reto', 'The challenge'], solucion: ['La solución', 'The solution'], desarrollo: ['Cómo se hizo', 'How it was built'], resultado: ['Resultado', 'Outcome'],
   todas: ['Todas', 'All'], todosSec: ['Todos', 'All'], ninguno: ['Ningún certificado coincide.', 'No certificate matches.'],
   sinRol: ['Ese año se estaba formando el siguiente paso.', 'That year the next step was taking shape.'],
+  masRoles: ['Y {n} más en paralelo', 'And {n} more in parallel'],
   desde: ['desde', 'since'], nuevo: ['nuevo', 'new'],
   pasa: ['Pasa el ratón o toca una celda para ver el cliente.', 'Hover or tap a cell to see the client.'],
 };
@@ -180,8 +182,9 @@ function trayectoria(D) {
     anioAct = y; slider.value = y; slider.style.setProperty('--p', ((y - INICIO) / (AHORA - INICIO) * 100) + '%');
     $('#anioN').textContent = y;
     $('#anioLugar').textContent = y >= 2025 ? (EN ? 'Madrid, Spain' : 'Madrid, España') : (EN ? 'Caracas, Venezuela' : 'Caracas, Venezuela');
-    const activos = roles.filter((x) => x.r[0] <= y && x.r[1] >= y).sort((a, b) => b.r[0] - a.r[0]).slice(0, 4);
+    const todosA = roles.filter((x) => x.r[0] <= y && x.r[1] >= y).sort((a, b) => b.r[0] - a.r[0]), activos = todosA.slice(0, 4), resto = todosA.length - activos.length;
     $('#roles').innerHTML = activos.length ? activos.map((x) => `<article class="rol${x.r[0] === y ? ' nuevo' : ''}"><span class="rol-anio">${x.r[0] === y ? t('nuevo') : t('desde') + ' ' + x.r[0]}</span><h3>${esc(L(x, 'title'))}</h3><p>${esc(x.company)}</p></article>`).join('') : `<p class="roles-vacio">${t('sinRol')}</p>`;
+    if (resto > 0) $('#roles').insertAdjacentHTML('beforeend', `<p class="roles-mas">${t('masRoles').replace('{n}', resto)}: ${todosA.slice(4).map((x) => esc(x.company)).join(' · ')}</p>`);
     $$('#capas li').forEach((li) => { const on = +li.dataset.y <= y; if (on && animar && !li.classList.contains('on')) { li.classList.add('recien'); setTimeout(() => li.classList.remove('recien'), 1000); } li.classList.toggle('on', on); });
     $$('i', panal).forEach((c, i) => { c.classList.toggle('on', INICIO + i <= y); c.classList.toggle('actual', INICIO + i === y); });
   };
@@ -196,6 +199,7 @@ function trayectoria(D) {
   slider.addEventListener('pointerdown', para);
   // Se reproduce sola la primera vez que se ve
   if (!trayectoria.vista && !reducido) { trayectoria.vista = true; const ob = new IntersectionObserver(([e]) => { if (e.isIntersecting && e.intersectionRatio > .5) { ob.disconnect(); if (!temp && anioAct === INICIO) btn.click(); } }, { threshold: .5 }); ob.observe($('.maquina')); }
+  $('.todos summary').textContent = t('todos').replace('{n}', D.exp.length);
   $('#listaExp').innerHTML = D.exp.map((x) => `<li><small>${esc(L(x, 'year'))}</small><h3>${esc(L(x, 'title'))}</h3><p><b>${esc(x.company)}</b> · ${esc(L(x, 'description'))}</p></li>`).join('');
 }
 
@@ -249,19 +253,17 @@ function sobre(D) {
 
 /* ---------- Clientes ---------- */
 const SECTORES = [
-  ['salud', 'Salud', 'Healthcare', '#7bd88f', /m[eé]dic|policl|diagn[oó]s|cl[ií]nic/i],
-  ['edu', 'Educación', 'Education', '#6ea8ff', /universidad|unidad educativa|u\.e\b|colegio|escuela|formaci[oó]n/i],
-  ['pub', 'Sector público', 'Public sector', '#b48cff', /alcald|ministerio|polic|guardia|gobierno|petr[oó]leos/i],
-  ['fin', 'Banca y finanzas', 'Banking & finance', '#5fd4c4', /banco|credit|inteligensa|scan2tips/i],
-  ['com', 'Comercio y restauración', 'Retail & hospitality', '#ff8a5c', /centro comercial|supermercado|automercado|panader|restaurant|kinkos|importadora|turismo|tierra de fuego|enanitos/i],
-  ['ind', 'Industria', 'Industry', '#ff6f91', /industri|fabricaci|corrosi|multigoma|metal|silenciador|hipercaucho|simmons|confort|prosein|niveral|envases|grupo zz|odr?ebre|constaven|proinmol|xantos|impresos|tipograf|litograf|utilcopy|gr[aá]fica|printon|print3d|diprocher|blindados|yutico/i],
-  ['emp', 'Empresas y servicios', 'Business & services', '#e8c44a', /./],
+  ['empresa', 'Empresas', 'Companies', '#e8c44a', 'empresas', 'companies'],
+  ['publico', 'Administraciones públicas', 'Public bodies', '#b48cff', 'administraciones públicas', 'public bodies'],
+  ['educacion', 'Centros educativos', 'Schools & universities', '#6ea8ff', 'centros educativos', 'schools & universities'],
+  ['salud', 'Centros de salud', 'Healthcare centres', '#7bd88f', 'centros de salud', 'healthcare centres'],
 ];
 let sectorAct = null;
 function clientes(D) {
-  const cl = D.cli.map((c) => ({ ...c, s: SECTORES.find((s) => s[4].test(c.name))[0] }));
+  const cl = D.cli.map((c) => ({ ...c, s: c.tipo || 'empresa' }));
+  $('#desglose').textContent = SECTORES.map((s) => `${cl.filter((c) => c.s === s[0]).length} ${EN ? s[5] : s[4]}`).join(' · ');
   const cuenta = (k) => cl.filter((c) => c.s === k).length;
-  $('#sectores').setAttribute('aria-label', EN ? 'Filter by sector' : 'Filtrar por sector');
+  $('#sectores').setAttribute('aria-label', t('filtrarTipo'));
   $('#sectores').innerHTML = `<button type="button" data-s="" aria-pressed="${!sectorAct}">${t('todosSec')}<b>${cl.length}</b></button>` + SECTORES.map((s) => `<button type="button" data-s="${s[0]}" aria-pressed="${sectorAct === s[0]}"><i style="display:inline-block;width:10px;height:11px;margin-right:8px;clip-path:var(--hex);background:${s[3]}"></i>${EN ? s[2] : s[1]}<b>${cuenta(s[0])}</b></button>`).join('');
   const ini = (n) => n.replace(/^(Centro Comercial|Centro|Unidad Educativa|U\.E|Universidad|Alcaldía del Municipio|Consorcio|Restaurant\.?|Panader[ií]a|Inversiones|Grupo|Corporación|Distribuidora|Servicios|Taller)\s+/i, '').replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ0-9 ]/g, '').split(/\s+/).filter((w) => w.length > 2 || /\d/.test(w)).slice(0, 2).map((w) => w[0]).join('').toUpperCase() || n.slice(0, 2).toUpperCase();
   const cont = $('#panalClientes');
