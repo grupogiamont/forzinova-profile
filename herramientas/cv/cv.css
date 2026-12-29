@@ -1,0 +1,109 @@
+/* Currículum en A4. Misma identidad que la web: azul noche, oro, Sora y Rajdhani, y una celda por año. */
+@font-face { font-family: 'Sora'; src: url('fuentes/Sora-Regular.ttf') format('truetype'); font-weight: 400; }
+@font-face { font-family: 'Sora'; src: url('fuentes/Sora-SemiBold.ttf') format('truetype'); font-weight: 600; }
+@font-face { font-family: 'Sora'; src: url('fuentes/Sora-Bold.ttf') format('truetype'); font-weight: 700; }
+@font-face { font-family: 'Sora'; src: url('fuentes/Sora-ExtraBold.ttf') format('truetype'); font-weight: 800; }
+@font-face { font-family: 'Rajdhani'; src: url('fuentes/Rajdhani-Medium.ttf') format('truetype'); font-weight: 500; }
+@font-face { font-family: 'Rajdhani'; src: url('fuentes/Rajdhani-SemiBold.ttf') format('truetype'); font-weight: 600; }
+
+:root {
+  --noche: #0b1424;
+  --noche-2: #050a14;
+  --tinta: #121a2b;
+  --tinta-2: #4a5468;
+  --oro: #e8c44a;
+  --oro-txt: #7a5a0c;
+  --filo: #dcd3bd;
+  --carril: 38mm;
+}
+
+@page {
+  size: A4;
+  /* Sin margen lateral en la hoja: lo pone el cuerpo, y así la cabecera llega de borde a borde. */
+  margin: 13mm 0 15mm 0;
+  @bottom-left { content: "Ozain Giannelli"; padding-left: 16mm; font: 500 8pt 'Rajdhani', sans-serif; color: #4a5468; }
+  @bottom-right { content: counter(page) " de " counter(pages); padding-right: 16mm; font: 500 8pt 'Rajdhani', sans-serif; color: #4a5468; }
+}
+@page :first { margin-top: 0; }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; padding: 0 16mm; font: 400 8.4pt/1.48 'Sora', system-ui, sans-serif; color: var(--tinta); }
+p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 { margin: 0; font-family: 'Sora', sans-serif; }
+
+/* ---------- Cabecera: la única zona oscura ---------- */
+.cabecera {
+  margin: 0 -16mm 6mm;
+  padding: 11.5mm 16mm 5mm;
+  background: linear-gradient(170deg, var(--noche) 0%, var(--noche-2) 100%);
+  color: #eef2f8;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 10mm;
+  row-gap: 6.5mm;
+  align-items: end;
+}
+.cabecera h1 { font-size: 27pt; font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
+.cabecera .titulo { margin-top: 2mm; font: 600 12.5pt/1.2 'Rajdhani', sans-serif; letter-spacing: .02em; color: #f1d77a; }
+.cabecera .lema { margin-top: 2.6mm; max-width: 96mm; font-size: 8.8pt; line-height: 1.5; color: #b3bfd3; }
+.contacto { list-style: none; margin: 0; padding: 0; text-align: right; font: 500 9.6pt/1.55 'Rajdhani', sans-serif; letter-spacing: .01em; color: #dfe6f1; }
+.panal { grid-column: 1 / -1; display: block; }
+.panal text { font: 500 2.5px 'Rajdhani', sans-serif; fill: #8f9db5; letter-spacing: .04em; }
+
+/* ---------- Secciones ---------- */
+section { margin-bottom: 5.6mm; }
+section.entera { break-inside: avoid; }   /* los casos se leen juntos: no se parten entre dos hojas */
+h2 {
+  font-size: 11.5pt; font-weight: 700; letter-spacing: -.005em;
+  padding-bottom: 1.4mm; margin-bottom: 3mm;
+  border-bottom: .35mm solid var(--oro);
+  break-after: avoid;
+}
+h3 { font-size: 9.2pt; font-weight: 600; line-height: 1.3; }
+
+.perfil .texto { columns: 2; column-gap: 8mm; }
+.perfil .texto p { margin-bottom: 2.2mm; text-align: left; hyphens: auto; }
+
+.capas { list-style: none; margin: 0; padding: 0; columns: 3; column-gap: 7mm; }
+.capas li { display: grid; grid-template-columns: 10.5mm 1fr; break-inside: avoid; padding: .45mm 0; }
+.capas b { font: 600 10pt/1.3 'Rajdhani', sans-serif; color: var(--oro-txt); }
+.capas span { line-height: 1.35; }
+
+/* Fecha en el carril izquierdo, contenido a la derecha de una línea continua */
+.fila { display: grid; grid-template-columns: var(--carril) 1fr; break-inside: avoid; }
+.fila .cuando { padding: .1mm 4mm 0 0; text-align: right; white-space: nowrap; font: 600 9.2pt/1.35 'Rajdhani', sans-serif; color: var(--oro-txt); }
+.fila .que { position: relative; padding: 0 0 3mm 4.6mm; border-left: .3mm solid var(--filo); }
+.fila .que::before {
+  content: ''; position: absolute; left: -1.25mm; top: .9mm; width: 2.2mm; height: 2.5mm;
+  background: var(--oro); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.fila.corta .que { padding-bottom: 1.9mm; }
+.donde { color: var(--tinta-2); margin: .3mm 0 .7mm; }
+.donde b { font-weight: 600; color: var(--tinta); }
+.tec { margin-top: .8mm; font: 500 8.6pt/1.35 'Rajdhani', sans-serif; letter-spacing: .01em; color: var(--tinta-2); }
+
+.caso { display: grid; grid-template-columns: var(--carril) 1fr; break-inside: avoid; }
+.caso .cifra { padding: 0 4mm 0 0; text-align: right; font: 600 14.5pt/1.1 'Rajdhani', sans-serif; color: var(--oro-txt); white-space: nowrap; }
+.caso .que { padding: 0 0 2.6mm 4.6mm; border-left: .3mm solid var(--filo); }
+.caso .cifra-txt { color: var(--tinta-2); margin-top: .2mm; }
+
+.nota { margin-top: 3.4mm; color: var(--tinta-2); }
+.nota.arriba { margin: 0 0 3mm; break-after: avoid; }
+
+.hab { list-style: none; margin: 0; padding: 0; columns: 3; column-gap: 7mm; }
+.hab li { break-inside: avoid; padding: .35mm 0 .35mm 3.4mm; position: relative; line-height: 1.35; }
+.hab li::before { content: ''; position: absolute; left: 0; top: 1.75mm; width: 1.5mm; height: 1.7mm; background: var(--oro); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+.recuento { list-style: none; margin: 0 0 4mm; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 2.6mm 3.4mm; break-inside: avoid; }
+.recuento li { break-inside: avoid; border-top: .3mm solid var(--filo); padding-top: 1mm; line-height: 1.3; color: var(--tinta-2); }
+.recuento b { display: block; font: 600 13pt/1.1 'Rajdhani', sans-serif; color: var(--oro-txt); }
+
+.certs { columns: 3; column-gap: 7mm; }
+.grupo { break-inside: avoid-column; margin-bottom: 3.2mm; }
+.grupo.largo { break-inside: auto; }
+.grupo h3 { margin-bottom: 1mm; break-after: avoid; }
+.grupo ul { list-style: none; margin: 0; padding: 0; }
+.grupo li { display: grid; grid-template-columns: 9mm 1fr; padding: .25mm 0; line-height: 1.35; break-inside: avoid; }
+.grupo li i { font: 600 9pt/1.3 'Rajdhani', sans-serif; font-style: normal; color: var(--oro-txt); }
