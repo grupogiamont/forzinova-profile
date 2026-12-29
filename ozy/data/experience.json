@@ -1,18 +1,24 @@
 [
   {
     "id": "exp-1",
-    "year": "2026 - Presente",
-    "year_en": "2026 - Present",
-    "title": "IT Support Specialist",
-    "company": "SOC1 — Betel Servicios Quality SL",
+    "year": "Ene 2026 – Actualidad",
+    "year_en": "Jan 2026 – Present",
+    "title": "Desarrollador de software",
+    "title_en": "Software Developer",
+    "company": "Grupo Sherco",
     "location": "Presencial",
     "location_en": "On-site",
-    "description": "Soporte técnico y resolución de incidencias multiarea.",
-    "description_en": "Multi-area technical support and incident resolution.",
+    "description": "Departamento de Informática. Desarrollo de software interno; diseño y desarrollo de ShercoIT, la plataforma de gestión de servicios informáticos (ITSM, RMM y mesa de ayuda).",
+    "description_en": "IT Department. In-house software development; design and development of ShercoIT, the IT service management platform (ITSM, RMM and help desk).",
     "responsibilities": [],
     "technologies": [
-      "Soporte Técnico",
-      "Resolución de Incidencias"
+      "ASP.NET",
+      "SQL Server",
+      "JavaScript",
+      "Node.js",
+      "NestJS",
+      "Windows",
+      "Linux"
     ],
     "image": "assets/images/experiencia-laboral.jpg"
   },
@@ -209,8 +215,8 @@
   },
   {
     "id": "exp-11",
-    "year": "Ago 2017 – Jul 2025",
-    "year_en": "Aug 2017 – Jul 2025",
+    "year": "Ago 2017 – Actualidad",
+    "year_en": "Aug 2017 – Present",
     "title": "Director de tecnología y Mercado corporativo",
     "title_en": "Director of Technology and Corporate Market",
     "company": "Consultora FORZINOVA CA",
