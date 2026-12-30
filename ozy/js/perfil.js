@@ -15,7 +15,7 @@ const T = {
   saltar: ['Saltar al contenido', 'Skip to content'],
   nTray: ['Trayectoria', 'Journey'], nCasos: ['Casos', 'Cases'], nClientes: ['Clientes', 'Clients'], nForm: ['Formación', 'Education'],
   hablemos: ['Hablemos', "Let's talk"],
-  antetitulo: ['Arquitecto de software y ciberseguridad · Madrid', 'Software & cybersecurity architect · Madrid'],
+  antetitulo: ['Desarrollador full-stack y DevSecOps · Madrid', 'Full-stack developer & DevSecOps · Madrid'],
   h1a: ['De reparar ordenadores', 'From fixing computers'], h1b: ['a blindar infraestructuras.', 'to hardening infrastructure.'],
   sub: ['Ozain Giannelli. 27 años construyendo tecnología que aguanta: de Caracas a Madrid, del taller a la nube.', 'Ozain Giannelli. 27 years building technology that holds up: from Caracas to Madrid, from the workshop to the cloud.'],
   verTray: ['Recorrer mi trayectoria', 'Walk through my journey'], cv: ['Descargar CV', 'Download CV'],
@@ -50,7 +50,7 @@ function traduce() {
   $$('[data-t]').forEach((e) => { e.textContent = t(e.dataset.t); });
   $$('[data-t-ph]').forEach((e) => { e.placeholder = t(e.dataset.tPh); });
   const b = $('#idioma'); b.textContent = EN ? 'ES' : 'EN'; b.setAttribute('aria-label', EN ? 'Cambiar a español' : 'Change language to English');
-  document.title = EN ? 'Ozain Giannelli · Software & cybersecurity architect' : 'Ozain Giannelli · Arquitecto de software y ciberseguridad';
+  document.title = EN ? 'Ozain Giannelli · Full-stack developer & DevSecOps' : 'Ozain Giannelli · Desarrollador full-stack y DevSecOps';
 }
 
 /* ---------- Hexágono de oro y cristal ---------- */
