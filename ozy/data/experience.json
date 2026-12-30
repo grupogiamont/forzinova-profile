@@ -325,24 +325,6 @@
     "image": "assets/images/experiencia-laboral.jpg"
   },
   {
-    "id": "exp-17",
-    "year": "2009 – 2011",
-    "title": "Gerencia de Informática",
-    "title_en": "IT Management",
-    "company": "United Global LC, C.A",
-    "location": "Presencial",
-    "location_en": "On-site",
-    "description": "Administración, soporte, bases de datos clientes, supervisión, evaluación y apoyo a personal técnico en el área.",
-    "description_en": "Administration, support, client databases, supervision, evaluation, and support for technical staff in the area.",
-    "responsibilities": [],
-    "technologies": [
-      "Gerencia IT",
-      "Administración",
-      "Bases de Datos"
-    ],
-    "image": "assets/images/experiencia-laboral.jpg"
-  },
-  {
     "id": "exp-18",
     "year": "Ago 2008 – Ago 2010",
     "year_en": "Aug 2008 – Aug 2010",

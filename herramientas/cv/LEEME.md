@@ -9,7 +9,7 @@ Lee `ozy/data/*.json` y, de `ozy/js/perfil.js`, los hitos por año y las cifras 
 Qué lleva y qué no:
 
 - Solo lo que la página enseña. Sin teléfono y sin documentos de identidad.
-- Los 23 puestos y los 13 estudios, completos. Las tecnologías, solo en los puestos de los últimos diez años.
+- Los 22 puestos y los 13 estudios, completos. Las tecnologías, solo en los puestos de los últimos diez años.
 - Los certificados, contados por origen; uno a uno, los de The Bridge, Cisco, Hikvision, idiomas y los itinerarios de FUNDAE.
 
 Tipografías en `fuentes/`, con licencia SIL OFL 1.1 (`OFL-*.txt`): Rajdhani y Sora. Las cuatro Sora estáticas salen de `Sora-Variable.ttf` con `fonttools varLib.instancer` (pesos 400, 600, 700 y 800), porque Chrome incrusta mal la variable en el PDF.
